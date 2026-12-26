@@ -1,0 +1,37 @@
+.github/workflows/multi-platform-build.yml
+  s_f7e30e6e5246fc::t_9870c768f0ed9a 9,75
+packages/app/src/app/agent_sessions.rs
+  s_f7e30e6e5246fc::t_c8cc2fdbe1dcdf 2893
+packages/app/src/app/ai_comments.rs
+  s_f7e30e6e5246fc::t_357392e99225cb 421-424
+packages/app/src/app/ai_mode.rs
+  s_f7e30e6e5246fc::t_91c6c51ffdc0dd 40885-40893
+packages/app/src/app/open_in.rs
+  s_f7e30e6e5246fc::t_0749caf43827f1 509-516,558,560,562,565,567,569-571,583,585,624-625
+packages/app/src/app/permission_policy.rs
+  s_f7e30e6e5246fc::t_a376250ca45069 1,327,330,336,340-358,360,635-637,640-654,700,706,718,736-759
+packages/app/tests/fixtures/mock_lsp.py
+  s_f7e30e6e5246fc::t_3a91c1861dd807 36-41
+scripts/package-linux.sh
+  s_f7e30e6e5246fc::t_012114dadb671c 8
+scripts/package-macos.sh
+  s_f7e30e6e5246fc::t_a7af16890c2ee8 8
+scripts/package-windows.ps1
+  s_f7e30e6e5246fc::t_597bf19f9a833f 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "738eb4fe3db5ec7cf63e15517fec4e87bc3ed6e4",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}
