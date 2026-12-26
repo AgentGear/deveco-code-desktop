@@ -1,0 +1,19 @@
+README.md
+  s_f7e30e6e5246fc::t_1b19e7ea24fee2 903-904
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "d41211076bdd5d335d1933a0b3af609cadd8b89f",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}
