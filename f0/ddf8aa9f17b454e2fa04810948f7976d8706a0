@@ -1,0 +1,23 @@
+.gitignore
+  s_f7e30e6e5246fc::t_99515e63642bdf 7
+integrations/deveco-code/upstream/packages/opencode/script/postinstall.ts
+  s_f7e30e6e5246fc::t_9b3d1830440b45 23-24,85-117,138-141,143-145
+packages/app/src/app/ai_mode.rs
+  s_f7e30e6e5246fc::t_59a8b9f2818220 38760,38770-38779
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "f0ddf8aa9f17b454e2fa04810948f7976d8706a0",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}
