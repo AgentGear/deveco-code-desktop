@@ -1,0 +1,29 @@
+integrations/deveco-code/upstream/packages/app/public/favicon-v3.svg
+  s_f7e30e6e5246fc::t_eafa3d6cba60de 1-7
+integrations/deveco-code/upstream/packages/app/public/favicon.svg
+  s_f7e30e6e5246fc::t_f88ace19174eb6 1-7
+integrations/deveco-code/upstream/packages/app/public/site.webmanifest
+  s_f7e30e6e5246fc::t_ae15d16ba6523f 1-21
+integrations/deveco-code/upstream/packages/app/src/custom-elements.d.ts
+  s_f7e30e6e5246fc::t_80ba111c46a630 1
+packages/core/src/analysis.rs
+  s_f7e30e6e5246fc::t_742eb6b33a43be 2691-2693
+packages/core/src/terminal_text.rs
+  s_f7e30e6e5246fc::t_954ad4cd50207a 83-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "3d15653fd87c3619046e750f90a19cc81cec6b57",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}

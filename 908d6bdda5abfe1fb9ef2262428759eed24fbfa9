@@ -1,0 +1,43 @@
+ARCHITECTURE.md
+  s_f7e30e6e5246fc::t_e3ed3d01cdc35b 201-213,1386-1387,1396
+README.md
+  s_f7e30e6e5246fc::t_86d095df19dab6 545
+packages/agent/src/client.rs
+  s_f7e30e6e5246fc::t_13c4e14acfa3e0 12-15,356-389,1189,1204,1919-1990,2612
+packages/agent/src/lib.rs
+  s_f7e30e6e5246fc::t_40597b00db23ca 35,70-87
+packages/agent/src/runtime.rs
+  s_f7e30e6e5246fc::t_11e0ff99c4395a 15-20,50-53,349-358,753-767,1574-1662,2540
+packages/app/src/app.rs
+  s_f7e30e6e5246fc::t_4c9b34492c7f14 104,3594,4368,6172,22636,23583-23666,26494,27340,27345,27368-27370,36780
+packages/app/src/app/ai_mode.rs
+  s_f7e30e6e5246fc::t_d90a854c2f23bb 5869,34385-34386,35119-35149,36588
+packages/app/src/app/model_settings.rs
+  s_f7e30e6e5246fc::t_c18c3d884d507c 1-1113
+packages/app/src/app/settings_panel.rs
+  s_f7e30e6e5246fc::t_d26ab83220352c 34,44,46,58,71,84,97,108,557,923-925,939-947,958-961,1002-1004,1015-1017
+packages/app/src/app/settings_search.rs
+  s_f7e30e6e5246fc::t_f683850f47cab1 60-67,650-662
+packages/core/src/git.rs
+  s_f7e30e6e5246fc::t_0ee7e169a328f1 1900,1903-1925,1930-1931,1939,2030,2072,2151,2221,2229,2304,2387,2486,2494,2621,2629,2836,2844,2977
+packages/server/src/providers.rs
+  s_f7e30e6e5246fc::t_b5f20a5787eda5 7,14-16,303-538,569-571,602-627,637-641,670-674,686-689,704,774-775,904-907,911-926,1002-1225
+packages/server/src/server.rs
+  s_f7e30e6e5246fc::t_f10e4bc00d2c51 16,63-67,825-829,900-936
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "908d6bdda5abfe1fb9ef2262428759eed24fbfa9",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}

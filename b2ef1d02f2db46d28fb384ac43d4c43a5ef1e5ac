@@ -1,0 +1,21 @@
+packages/core/src/git.rs
+  s_f7e30e6e5246fc::t_686ab5b8abb082 1874-1880,2396
+packages/core/src/output_diagnostics.rs
+  s_f7e30e6e5246fc::t_e97f12e2ff853e 436-451,453-456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "b2ef1d02f2db46d28fb384ac43d4c43a5ef1e5ac",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}

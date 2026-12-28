@@ -1,0 +1,23 @@
+ARCHITECTURE.md
+  s_f7e30e6e5246fc::t_3ec251098a1274 90-92
+README.md
+  s_f7e30e6e5246fc::t_f218ccfa3e574b 276
+integrations/deveco-code/README.md
+  s_f7e30e6e5246fc::t_e14ce23d9fea70 13,17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "270511f08a8afb2aa6f9983b3d5db02868016a2e",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}

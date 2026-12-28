@@ -1,0 +1,21 @@
+packages/lsp/src/uri.rs
+  s_f7e30e6e5246fc::t_ebbedcb093e085 14,32-46
+packages/lsp/tests/session.rs
+  s_f7e30e6e5246fc::t_3631d08b7de191 46-51,239-254,288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "3083af046b52941378a0623138e1cff1c5e9da51",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}
