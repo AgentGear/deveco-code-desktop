@@ -1,0 +1,1387 @@
+.cargo/config.toml
+  s_f7e30e6e5246fc::t_455c5a291ee76e 1-3
+.github/AGENTS.md
+  s_f7e30e6e5246fc::t_96b55be060adc8 1-22
+.github/workflows/multi-platform-build.yml
+  s_f7e30e6e5246fc::t_93dcb167099882 1-156
+.gitignore
+  s_f7e30e6e5246fc::t_b013b0e3d3a1bd 1-6
+AGENTS.md
+  s_f7e30e6e5246fc::t_1f9724cdf72ec5 1-53
+ARCHITECTURE.md
+  s_f7e30e6e5246fc::t_e62b9a41204556 1-2111
+Cargo.lock
+  s_f7e30e6e5246fc::t_03f38a44cbb25e 1-4655
+Cargo.toml
+  s_f7e30e6e5246fc::t_5df18c126e0967 1-33
+README.md
+  s_f7e30e6e5246fc::t_08ec7fe214eba6 1-352
+docs/AGENTS.md
+  s_f7e30e6e5246fc::t_0b6a87cb6b83f3 1-16
+docs/project-structure.architecture.json
+  s_f7e30e6e5246fc::t_ec4eda43840321 1-375
+docs/project-structure.html
+  s_f7e30e6e5246fc::t_746e167643a965 1-15025
+docs/project-structure.visual-check.html
+  s_f7e30e6e5246fc::t_60a07c8aec61f7 1-32
+docs/project-structure.visual-check.json
+  s_f7e30e6e5246fc::t_b3c1574b8937f5 1-548
+examples/AGENTS.md
+  s_f7e30e6e5246fc::t_6e896b4c3dccbc 1-19
+examples/browser-check/index.html
+  s_f7e30e6e5246fc::t_4873fb3c220212 1-21
+examples/browser-check/second.html
+  s_f7e30e6e5246fc::t_b4f9f827bad0b1 1-9
+examples/generic-workspace/README.md
+  s_f7e30e6e5246fc::t_f60d6c63fef3b5 1-23
+examples/generic-workspace/src/greeter.ts
+  s_f7e30e6e5246fc::t_dd6efb184b3e50 1-3
+examples/generic-workspace/src/index.ts
+  s_f7e30e6e5246fc::t_1036e5c37a6e27 1-7
+integrations/deveco-code/AGENTS.md
+  s_f7e30e6e5246fc::t_f171079e5c1337 1-21
+integrations/deveco-code/README.md
+  s_f7e30e6e5246fc::t_e82fe6374079f8 1-199
+integrations/deveco-code/upstream.json
+  s_f7e30e6e5246fc::t_dc26d85ba12872 1-6
+packages/AGENTS.md
+  s_f7e30e6e5246fc::t_9219d77f8a84b6 1-28
+packages/agent/AGENTS.md
+  s_f7e30e6e5246fc::t_c17351d6b0addd 1-35
+packages/agent/Cargo.toml
+  s_f7e30e6e5246fc::t_869a17c8d639bf 1-15
+packages/agent/src/client.rs
+  s_f7e30e6e5246fc::t_719eac293000be 1-2923
+packages/agent/src/error.rs
+  s_f7e30e6e5246fc::t_be3b03ac79511e 1-47
+packages/agent/src/events.rs
+  s_f7e30e6e5246fc::t_2c22b54d374e03 1-1492
+packages/agent/src/history.rs
+  s_f7e30e6e5246fc::t_342ffb2f889a50 1-608
+packages/agent/src/http.rs
+  s_f7e30e6e5246fc::t_3a3914fff4bd38 1-407
+packages/agent/src/lib.rs
+  s_f7e30e6e5246fc::t_4418867eae074c 1-858
+packages/agent/src/runtime.rs
+  s_f7e30e6e5246fc::t_6bd93300c5c8f4 1-2638
+packages/agent/src/service.rs
+  s_f7e30e6e5246fc::t_371332a30ffa82 1-984
+packages/agent/tests/first_prompt_model.rs
+  s_f7e30e6e5246fc::t_5dd94e54e2d0ee 1-447
+packages/agent/tests/goal_runtime.rs
+  s_f7e30e6e5246fc::t_7c300088abe3af 1-429
+packages/agent/tests/mcp_runtime.rs
+  s_f7e30e6e5246fc::t_53c2f44e7e68ec 1-425
+packages/app/AGENTS.md
+  s_f7e30e6e5246fc::t_c04191a90fc35f 1-75
+packages/app/Cargo.toml
+  s_f7e30e6e5246fc::t_41c5663268e80e 1-37
+packages/app/src/app.rs
+  s_f7e30e6e5246fc::t_e0930d134af6f7 1-42260
+packages/app/src/app/agent_changes.rs
+  s_f7e30e6e5246fc::t_9b4758ad4ec965 1-1600
+packages/app/src/app/agent_commit.rs
+  s_f7e30e6e5246fc::t_82d66f64b02c1a 1-1152
+packages/app/src/app/agent_delete_undo.rs
+  s_f7e30e6e5246fc::t_a92307a5124ad1 1-292
+packages/app/src/app/agent_feedback.rs
+  s_f7e30e6e5246fc::t_df939d4e3a6afa 1-190
+packages/app/src/app/agent_notifications.rs
+  s_f7e30e6e5246fc::t_29f20bbcb50572 1-871
+packages/app/src/app/agent_session_tabs.rs
+  s_f7e30e6e5246fc::t_d9d8e261169da6 1-897
+packages/app/src/app/agent_sessions.rs
+  s_f7e30e6e5246fc::t_7d8875417851a7 1-4832
+packages/app/src/app/agent_tasks.rs
+  s_f7e30e6e5246fc::t_e7a5ae9f80570a 1-1087
+packages/app/src/app/ai_code_blocks.rs
+  s_f7e30e6e5246fc::t_63e90f4ed0c5d9 1-334
+packages/app/src/app/ai_commands.rs
+  s_f7e30e6e5246fc::t_0671a8e754f32f 1-3402
+packages/app/src/app/ai_comments.rs
+  s_f7e30e6e5246fc::t_1cf27f2946a98e 1-547
+packages/app/src/app/ai_context.rs
+  s_f7e30e6e5246fc::t_8a4afdb19e5143 1-2593
+packages/app/src/app/ai_discover.rs
+  s_f7e30e6e5246fc::t_a3daa5ce3cbc98 1-1239
+packages/app/src/app/ai_discover_store.rs
+  s_f7e30e6e5246fc::t_88b247d9659395 1-397
+packages/app/src/app/ai_experts.rs
+  s_f7e30e6e5246fc::t_b5478d98dc0db2 1-872
+packages/app/src/app/ai_find.rs
+  s_f7e30e6e5246fc::t_8846397abfcf89 1-656
+packages/app/src/app/ai_followup.rs
+  s_f7e30e6e5246fc::t_593ce77fc9c2bc 1-1443
+packages/app/src/app/ai_image_viewer.rs
+  s_f7e30e6e5246fc::t_98a463d7528876 1-129
+packages/app/src/app/ai_inspector_tabs.rs
+  s_f7e30e6e5246fc::t_85405f29efbfff 1-173
+packages/app/src/app/ai_library.rs
+  s_f7e30e6e5246fc::t_06aa926356dbba 1-1184
+packages/app/src/app/ai_mentions.rs
+  s_f7e30e6e5246fc::t_ed476c7434686d 1-1246
+packages/app/src/app/ai_mode.rs
+  s_f7e30e6e5246fc::t_75988c91701ba8 1-41024
+packages/app/src/app/ai_prompt_history.rs
+  s_f7e30e6e5246fc::t_d21007b54d4df0 1-822
+packages/app/src/app/ai_queue.rs
+  s_f7e30e6e5246fc::t_b87be3f9e44274 1-843
+packages/app/src/app/ai_quotes.rs
+  s_f7e30e6e5246fc::t_68f1ceafb2c891 1-430
+packages/app/src/app/ai_sidebar_view.rs
+  s_f7e30e6e5246fc::t_a5f08bc0d3ce10 1-475
+packages/app/src/app/ai_summary.rs
+  s_f7e30e6e5246fc::t_a47d8a97024eb0 1-1981
+packages/app/src/app/ai_tools.rs
+  s_f7e30e6e5246fc::t_70698c2c690d71 1-2305
+packages/app/src/app/ai_transcript.rs
+  s_f7e30e6e5246fc::t_d989c983468d72 1-624
+packages/app/src/app/automations.rs
+  s_f7e30e6e5246fc::t_53f9fd27d52a7a 1-1320
+packages/app/src/app/background_tasks.rs
+  s_f7e30e6e5246fc::t_ed215b5dbccacd 1-355
+packages/app/src/app/browser.rs
+  s_f7e30e6e5246fc::t_fbbbf894402c1c 1-1524
+packages/app/src/app/browser/native.rs
+  s_f7e30e6e5246fc::t_efb2ff703d5e23 1-240
+packages/app/src/app/command_history.rs
+  s_f7e30e6e5246fc::t_a162916339715b 1-246
+packages/app/src/app/conversation_flow.rs
+  s_f7e30e6e5246fc::t_1990c81a538a8a 1-227
+packages/app/src/app/debug.rs
+  s_f7e30e6e5246fc::t_60c430d1d56ff0 1-2275
+packages/app/src/app/file_drop.rs
+  s_f7e30e6e5246fc::t_59490e87f8a404 1-383
+packages/app/src/app/find.rs
+  s_f7e30e6e5246fc::t_3549f5d59634cb 1-318
+packages/app/src/app/git_workspace.rs
+  s_f7e30e6e5246fc::t_525bfd1944ba27 1-2026
+packages/app/src/app/keep_awake.rs
+  s_f7e30e6e5246fc::t_bfb959e0f92069 1-105
+packages/app/src/app/local_skills.rs
+  s_f7e30e6e5246fc::t_3e29112f1d8558 1-1351
+packages/app/src/app/lsp_workspace.rs
+  s_f7e30e6e5246fc::t_5a27a3b12ac3cf 1-3065
+packages/app/src/app/mcp_servers.rs
+  s_f7e30e6e5246fc::t_acc4f037fe5aa6 1-1563
+packages/app/src/app/menus.rs
+  s_f7e30e6e5246fc::t_5e730cd0427369 1-139
+packages/app/src/app/model_settings.rs
+  s_f7e30e6e5246fc::t_736130e10d900a 1-1456
+packages/app/src/app/open_in.rs
+  s_f7e30e6e5246fc::t_9f8a21831de368 1-637
+packages/app/src/app/pages.rs
+  s_f7e30e6e5246fc::t_06d8cda2a0424e 1-220
+packages/app/src/app/pane_layout.rs
+  s_f7e30e6e5246fc::t_00306798b6f383 1-238
+packages/app/src/app/permission_policy.rs
+  s_f7e30e6e5246fc::t_04f662c2e535ed 1-1034
+packages/app/src/app/project_rules.rs
+  s_f7e30e6e5246fc::t_0a90eb3b5c2b1d 1-478
+packages/app/src/app/quick_edit.rs
+  s_f7e30e6e5246fc::t_690789597f762f 1-1319
+packages/app/src/app/recent_projects.rs
+  s_f7e30e6e5246fc::t_0d7244e045ab6e 1-744
+packages/app/src/app/send_outbox.rs
+  s_f7e30e6e5246fc::t_4947a830fe8e41 1-1044
+packages/app/src/app/settings_panel.rs
+  s_f7e30e6e5246fc::t_e68d9cfec4ddf7 1-1262
+packages/app/src/app/settings_search.rs
+  s_f7e30e6e5246fc::t_e1481b077293ee 1-809
+packages/app/src/app/shortcuts.rs
+  s_f7e30e6e5246fc::t_ecaef19940697d 1-344
+packages/app/src/app/tasks.rs
+  s_f7e30e6e5246fc::t_7a06de7da2e125 1-227
+packages/app/src/app/terminal_history.rs
+  s_f7e30e6e5246fc::t_894c7d4434d9a9 1-255
+packages/app/src/app/theme.rs
+  s_f7e30e6e5246fc::t_77cfbe287fe418 1-170
+packages/app/src/app/voice.rs
+  s_f7e30e6e5246fc::t_5354dcb6d2b6e8 1-614
+packages/app/src/app/workbench.rs
+  s_f7e30e6e5246fc::t_9aa91e62db3132 1-5858
+packages/app/src/app/workspace_activity.rs
+  s_f7e30e6e5246fc::t_202c80d252a4a4 1-1270
+packages/app/src/app/workspace_memory.rs
+  s_f7e30e6e5246fc::t_6009f388740e4a 1-842
+packages/app/src/app/workspace_search.rs
+  s_f7e30e6e5246fc::t_2cf5e248ae6398 1-723
+packages/app/src/build_info.rs
+  s_f7e30e6e5246fc::t_83869631d1e8a0 1-131
+packages/app/src/bundle.rs
+  s_f7e30e6e5246fc::t_9eed08cb8105f9 1-83
+packages/app/src/icons.rs
+  s_f7e30e6e5246fc::t_9409bda8015b7c 1-322
+packages/app/src/instance.rs
+  s_f7e30e6e5246fc::t_d85230fcabad62 1-624
+packages/app/src/main.rs
+  s_f7e30e6e5246fc::t_95140e0e57f658 1-110
+packages/app/src/provider_icons.rs
+  s_f7e30e6e5246fc::t_38095f5ed443de 1-61
+packages/app/src/provider_icons_batch5.rs
+  s_f7e30e6e5246fc::t_793976dc09f390 1-77
+packages/app/src/provider_icons_ext.rs
+  s_f7e30e6e5246fc::t_8d684daa8a88e6 1-54
+packages/app/src/provider_icons_more.rs
+  s_f7e30e6e5246fc::t_9559c4f243e332 1-79
+packages/app/src/provider_icons_rest.rs
+  s_f7e30e6e5246fc::t_6a7bdc8195406c 1-63
+packages/app/tests/fixtures/mock_lsp.py
+  s_f7e30e6e5246fc::t_63a57abb6ac774 1-373
+packages/core/AGENTS.md
+  s_f7e30e6e5246fc::t_50ba9d0e06bb11 1-27
+packages/core/Cargo.toml
+  s_f7e30e6e5246fc::t_63573742c510d9 1-18
+packages/core/src/analysis.rs
+  s_f7e30e6e5246fc::t_f91bdeabfcb288 1-5954
+packages/core/src/change_review.rs
+  s_f7e30e6e5246fc::t_5aceea48ed4b9d 1-921
+packages/core/src/cmake.rs
+  s_f7e30e6e5246fc::t_a5b5f792897a03 1-2545
+packages/core/src/editing.rs
+  s_f7e30e6e5246fc::t_befeaa16fd9dd8 1-3100
+packages/core/src/folding.rs
+  s_f7e30e6e5246fc::t_3c5ee66799be77 1-1627
+packages/core/src/formatter.rs
+  s_f7e30e6e5246fc::t_6536e5c015f99d 1-1486
+packages/core/src/git.rs
+  s_f7e30e6e5246fc::t_0dc0369262eae1 1-2979
+packages/core/src/lib.rs
+  s_f7e30e6e5246fc::t_e1f61ceaf5e021 1-195
+packages/core/src/occurrences.rs
+  s_f7e30e6e5246fc::t_7ef8b843f1dffb 1-228
+packages/core/src/output_diagnostics.rs
+  s_f7e30e6e5246fc::t_c765f10d4f9ea0 1-472
+packages/core/src/session.rs
+  s_f7e30e6e5246fc::t_449a1cb08dae05 1-607
+packages/core/src/settings.rs
+  s_f7e30e6e5246fc::t_2411613fc640a3 1-250
+packages/core/src/terminal.rs
+  s_f7e30e6e5246fc::t_ce1279619ab4e2 1-1516
+packages/core/src/terminal_text.rs
+  s_f7e30e6e5246fc::t_6d03062e40a6c8 1-541
+packages/core/src/watch.rs
+  s_f7e30e6e5246fc::t_8ca32c04ca420a 1-191
+packages/core/src/workspace.rs
+  s_f7e30e6e5246fc::t_da83ca1d9859c9 1-1134
+packages/debug/AGENTS.md
+  s_f7e30e6e5246fc::t_be9aa4d0d02601 1-33
+packages/debug/Cargo.toml
+  s_f7e30e6e5246fc::t_7e514f66457ad0 1-11
+packages/debug/src/config.rs
+  s_f7e30e6e5246fc::t_018b8c8aefbcbd 1-603
+packages/debug/src/lib.rs
+  s_f7e30e6e5246fc::t_34c28cb5775ab5 1-20
+packages/debug/src/protocol.rs
+  s_f7e30e6e5246fc::t_72b498be2c0f7e 1-154
+packages/debug/src/session.rs
+  s_f7e30e6e5246fc::t_e6cbf0172afd11 1-1202
+packages/debug/tests/session.rs
+  s_f7e30e6e5246fc::t_3c00c79b7f85ee 1-417
+packages/lsp/AGENTS.md
+  s_f7e30e6e5246fc::t_0fadeca1670769 1-32
+packages/lsp/Cargo.toml
+  s_f7e30e6e5246fc::t_ecfc1e944b1d22 1-11
+packages/lsp/src/config.rs
+  s_f7e30e6e5246fc::t_cf227b388ffb7c 1-390
+packages/lsp/src/lib.rs
+  s_f7e30e6e5246fc::t_89187a377d96cd 1-23
+packages/lsp/src/protocol.rs
+  s_f7e30e6e5246fc::t_9c172899ee944b 1-154
+packages/lsp/src/session.rs
+  s_f7e30e6e5246fc::t_6476defd633273 1-2126
+packages/lsp/src/uri.rs
+  s_f7e30e6e5246fc::t_af5575cfdc5729 1-124
+packages/lsp/tests/session.rs
+  s_f7e30e6e5246fc::t_43a0ef768947d7 1-565
+packages/server/AGENTS.md
+  s_f7e30e6e5246fc::t_dd7e646689c060 1-61
+packages/server/Cargo.toml
+  s_f7e30e6e5246fc::t_5b3f97bac74212 1-25
+packages/server/resources/AGENTS.md
+  s_f7e30e6e5246fc::t_4fc4c4c9346fca 1-35
+packages/server/resources/models.dev.json
+  s_f7e30e6e5246fc::t_139ed2e27dab64 1
+packages/server/resources/prompts/agent/ask.txt
+  s_f7e30e6e5246fc::t_2e203c74f1bb31 1-308
+packages/server/resources/prompts/agent/build.txt
+  s_f7e30e6e5246fc::t_243c2914e6eda5 1-169
+packages/server/resources/prompts/agent/compaction.txt
+  s_f7e30e6e5246fc::t_864c07e1ad3409 1-9
+packages/server/resources/prompts/agent/debug.txt
+  s_f7e30e6e5246fc::t_8d26572a71fc3b 1-148
+packages/server/resources/prompts/agent/dfx.txt
+  s_f7e30e6e5246fc::t_4d5891e084f60f 1-50
+packages/server/resources/prompts/agent/explore.txt
+  s_f7e30e6e5246fc::t_65b26b778d170d 1-20
+packages/server/resources/prompts/agent/generate.txt
+  s_f7e30e6e5246fc::t_c4c2087c5c1dd0 1-75
+packages/server/resources/prompts/agent/goal.txt
+  s_f7e30e6e5246fc::t_7d40a8c0c84b32 1-94
+packages/server/resources/prompts/agent/plan.txt
+  s_f7e30e6e5246fc::t_9409853fe963db 1-110
+packages/server/resources/prompts/agent/sdd-workflow.txt
+  s_f7e30e6e5246fc::t_0f9739cb9559c8 1-142
+packages/server/resources/prompts/agent/summary.txt
+  s_f7e30e6e5246fc::t_cbf66f70c812f9 1-11
+packages/server/resources/prompts/agent/title.txt
+  s_f7e30e6e5246fc::t_b212d5111ca421 1-44
+packages/server/resources/prompts/command/analyze.txt
+  s_f7e30e6e5246fc::t_25b6e02564e14b 1-7
+packages/server/resources/prompts/command/debug.txt
+  s_f7e30e6e5246fc::t_19a4807eed335a 1-6
+packages/server/resources/prompts/command/profile.txt
+  s_f7e30e6e5246fc::t_641d6c34f96100 1-31
+packages/server/resources/prompts/sections/codebase/codebase-understanding.txt
+  s_f7e30e6e5246fc::t_bb1aad6daba3d0 1-5
+packages/server/resources/prompts/sections/rules/common.txt
+  s_f7e30e6e5246fc::t_0780e3e27dfb4f 1-103
+packages/server/resources/prompts/sections/rules/glm-5-3.txt
+  s_f7e30e6e5246fc::t_74ce42f21a1a23 1-89
+packages/server/resources/prompts/session/anthropic.txt
+  s_f7e30e6e5246fc::t_4b01ba8619dfe6 1-105
+packages/server/resources/prompts/session/ask-switch.txt
+  s_f7e30e6e5246fc::t_bb6544ee386b9e 1-6
+packages/server/resources/prompts/session/beast.txt
+  s_f7e30e6e5246fc::t_81e78f4721989c 1-147
+packages/server/resources/prompts/session/btw.txt
+  s_f7e30e6e5246fc::t_b35cc35b59a19b 1-10
+packages/server/resources/prompts/session/build-switch.txt
+  s_f7e30e6e5246fc::t_c3fa1433153577 1-5
+packages/server/resources/prompts/session/codex.txt
+  s_f7e30e6e5246fc::t_523d20dea89e71 1-79
+packages/server/resources/prompts/session/copilot-gpt-5.txt
+  s_f7e30e6e5246fc::t_81dd239060f9fc 1-143
+packages/server/resources/prompts/session/default.txt
+  s_f7e30e6e5246fc::t_6f7619898c2acf 1-95
+packages/server/resources/prompts/session/gemini.txt
+  s_f7e30e6e5246fc::t_7b13f6784cf83f 1-155
+packages/server/resources/prompts/session/gpt.txt
+  s_f7e30e6e5246fc::t_c05dcbaf4f3512 1-107
+packages/server/resources/prompts/session/kimi.txt
+  s_f7e30e6e5246fc::t_943638959be840 1-95
+packages/server/resources/prompts/session/plan-mode.txt
+  s_f7e30e6e5246fc::t_c02b58ed37733d 1-70
+packages/server/resources/prompts/session/plan-reminder-anthropic.txt
+  s_f7e30e6e5246fc::t_ad9c6f5532894c 1-67
+packages/server/resources/prompts/session/plan.txt
+  s_f7e30e6e5246fc::t_366b7bec959ed6 1-26
+packages/server/resources/prompts/session/trinity.txt
+  s_f7e30e6e5246fc::t_6bb1a4aaf1e68b 1-97
+packages/server/resources/prompts/tools/arkts_static_check.txt
+  s_f7e30e6e5246fc::t_a1b445b0a6aad3 1-5
+packages/server/resources/prompts/tools/compare_images.txt
+  s_f7e30e6e5246fc::t_89490fde194b52 1
+packages/server/resources/prompts/tools/compare_images_prompt.txt
+  s_f7e30e6e5246fc::t_ac7cf834ded373 1-8
+packages/server/resources/prompts/tools/debug-exit.txt
+  s_f7e30e6e5246fc::t_0ca6b534c00c12 1-7
+packages/server/resources/prompts/tools/get_ui_verification_record.txt
+  s_f7e30e6e5246fc::t_b7467ad21d893c 1
+packages/server/resources/prompts/tools/lsp.txt
+  s_f7e30e6e5246fc::t_cb63fb5ca574b9 1-24
+packages/server/resources/prompts/tools/plan_enter.txt
+  s_f7e30e6e5246fc::t_4441075478e05e 1-14
+packages/server/resources/prompts/tools/plan_exit.txt
+  s_f7e30e6e5246fc::t_a2382f800dc49f 1-13
+packages/server/resources/prompts/tools/plan_write.txt
+  s_f7e30e6e5246fc::t_a01928517d2e26 1-5
+packages/server/resources/prompts/tools/recognize_ui_components.txt
+  s_f7e30e6e5246fc::t_bf359798641956 1
+packages/server/resources/prompts/tools/recognize_ui_components_prompt.txt
+  s_f7e30e6e5246fc::t_46fc4c018e9996 1-8
+packages/server/resources/prompts/tools/skill.txt
+  s_f7e30e6e5246fc::t_2bda059117780a 1-5
+packages/server/resources/prompts/tools/spec_write.txt
+  s_f7e30e6e5246fc::t_050a2542e1c5ac 1-6
+packages/server/resources/prompts/tools/switch_cwd.txt
+  s_f7e30e6e5246fc::t_4aac4f91f71af9 1-14
+packages/server/resources/prompts/tools/task.txt
+  s_f7e30e6e5246fc::t_df4a1c10101a8f 1-19
+packages/server/resources/prompts/tools/ux_truncation_check.txt
+  s_f7e30e6e5246fc::t_b89bb55e880db2 1
+packages/server/resources/prompts/tools/ux_truncation_check_prompt.txt
+  s_f7e30e6e5246fc::t_74bf815e9742d1 1-59
+packages/server/resources/prompts/tools/verify_ui.txt
+  s_f7e30e6e5246fc::t_2e67ff8ccc3642 1-6
+packages/server/resources/prompts/tools/websearch.txt
+  s_f7e30e6e5246fc::t_dacdbfbd81aaaf 1-14
+packages/server/resources/sdd/commands/spec-implement.md
+  s_f7e30e6e5246fc::t_cb5853f44fd2f7 1-62
+packages/server/resources/sdd/commands/spec-plan.md
+  s_f7e30e6e5246fc::t_ffa7e655df4dd0 1-105
+packages/server/resources/sdd/commands/spec-specify.md
+  s_f7e30e6e5246fc::t_8e9f6b4811b34c 1-84
+packages/server/resources/sdd/commands/spec-tasks.md
+  s_f7e30e6e5246fc::t_5d79f2826d44fc 1-120
+packages/server/resources/sdd/commands/spec-verify.md
+  s_f7e30e6e5246fc::t_3442bed20d45e5 1-137
+packages/server/resources/sdd/report/goal-verify.cjs
+  s_f7e30e6e5246fc::t_650d40acd64d81 1-368
+packages/server/resources/sdd/report/qv-env.cjs
+  s_f7e30e6e5246fc::t_135925f20b1716 1-156
+packages/server/resources/sdd/report/qv-report.cjs
+  s_f7e30e6e5246fc::t_7b3de543f2802a 1-2506
+packages/server/resources/sdd/templates/plan-template.md
+  s_f7e30e6e5246fc::t_20cb7e0d4d8a1d 1-106
+packages/server/resources/sdd/templates/spec-template.md
+  s_f7e30e6e5246fc::t_86dc07cd5385b4 1-147
+packages/server/resources/sdd/templates/tasks-template.md
+  s_f7e30e6e5246fc::t_9ebaf861fffaf1 1-268
+packages/server/resources/skills/customize-deveco/SKILL.md
+  s_f7e30e6e5246fc::t_b24c2d7c70d325 1-590
+packages/server/resources/skills/deveco-cli/SKILL.md
+  s_f7e30e6e5246fc::t_0592ae65dac7bd 1-250
+packages/server/resources/skills/hmos-arkui-develop-skill/SKILL.md
+  s_f7e30e6e5246fc::t_98e19b049d883a 1-77
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/01-layout.md
+  s_f7e30e6e5246fc::t_2a88528a78211d 1-634
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/02-basic-components.md
+  s_f7e30e6e5246fc::t_9463e4eed11d95 1-649
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/03-data-display.md
+  s_f7e30e6e5246fc::t_985a7ef94fab51 1-81
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/04-selectors.md
+  s_f7e30e6e5246fc::t_0f6e6e121813ad 1-109
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/05-media.md
+  s_f7e30e6e5246fc::t_2964fccaff1429 1-90
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/06-advanced.md
+  s_f7e30e6e5246fc::t_a67d7dbb5bfc5d 1-32
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/07-security.md
+  s_f7e30e6e5246fc::t_3bcdd9caea2b7d 1-30
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/08-state-decorators.md
+  s_f7e30e6e5246fc::t_45f94773cdcb11 1-120
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/09-animation.md
+  s_f7e30e6e5246fc::t_807243f629e2c2 1-118
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/10-gesture.md
+  s_f7e30e6e5246fc::t_c83c66c4952460 1-89
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/11-dialog-menu.md
+  s_f7e30e6e5246fc::t_cb262646a4dfe5 1-152
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/12-navigation.md
+  s_f7e30e6e5246fc::t_5b576fd1e21d9c 1-127
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/13-rendering.md
+  s_f7e30e6e5246fc::t_daf76a94498dc3 1-52
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/14-extension.md
+  s_f7e30e6e5246fc::t_b5534086db6829 1-22
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/15-theme-style.md
+  s_f7e30e6e5246fc::t_e0274113393d83 1-10
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/16-enums.md
+  s_f7e30e6e5246fc::t_e09088fbe4427f 1-128
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/17-resources.md
+  s_f7e30e6e5246fc::t_bedfe134ac0a3c 1-401
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/18-error-code.md
+  s_f7e30e6e5246fc::t_78328d45abf7b3 1-24
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-apis/_index.md
+  s_f7e30e6e5246fc::t_2fa84f518f61fb 1-76
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/00-arkts-syntax.md
+  s_f7e30e6e5246fc::t_b68665f2a555e8 1-229
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/01-import.md
+  s_f7e30e6e5246fc::t_d11f649d4745e4 1-116
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/02-uicontext.md
+  s_f7e30e6e5246fc::t_b731b657180a14 1-56
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/03-component.md
+  s_f7e30e6e5246fc::t_1493e8cc0155a4 1-105
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/04-build.md
+  s_f7e30e6e5246fc::t_126907cfe082e7 1-41
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/05-state.md
+  s_f7e30e6e5246fc::t_8504672fb8fee8 1-300
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/06-rendering.md
+  s_f7e30e6e5246fc::t_e2970f18c665c9 1-67
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/07-attribute-params.md
+  s_f7e30e6e5246fc::t_bcc0750d1f4967 1-219
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/08-navigation.md
+  s_f7e30e6e5246fc::t_5cff145635489d 1-102
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/09-dialog.md
+  s_f7e30e6e5246fc::t_7271256a46394d 1-72
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/10-style.md
+  s_f7e30e6e5246fc::t_e0df01d142d4ff 1-90
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/11-extension.md
+  s_f7e30e6e5246fc::t_022117bcdb1210 1-54
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/12-layout.md
+  s_f7e30e6e5246fc::t_0c4fa808900f54 1-69
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/13-performance.md
+  s_f7e30e6e5246fc::t_34b95fb57d51d6 1-27
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/14-deprecated.md
+  s_f7e30e6e5246fc::t_eb35a43b247aa3 1-28
+packages/server/resources/skills/hmos-arkui-develop-skill/references/quick-rules/_index.md
+  s_f7e30e6e5246fc::t_4a451ffde6952e 1-79
+packages/server/resources/skills/hmos-arkui-develop-skill/references/style-guide.md
+  s_f7e30e6e5246fc::t_1f6a89b7e869cf 1-491
+packages/server/resources/skills/hmos-arkui-develop-skill/test-cases/code_gen_cases.json
+  s_f7e30e6e5246fc::t_e8f4a2b5eb6cb5 1-292
+packages/server/resources/skills/hmos-design-to-arkts/FILES.md
+  s_f7e30e6e5246fc::t_a08b6d0e776c70 1-236
+packages/server/resources/skills/hmos-design-to-arkts/SKILL.md
+  s_f7e30e6e5246fc::t_5c3e6c36312ead 1-287
+packages/server/resources/skills/hmos-design-to-arkts/evals/evals.json
+  s_f7e30e6e5246fc::t_ffb0e4c532a103 1-372
+packages/server/resources/skills/hmos-design-to-arkts/references/adaptation-matrix.schema.json
+  s_f7e30e6e5246fc::t_898dda8ef113cb 1-721
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/FILES.md
+  s_f7e30e6e5246fc::t_d233e3aff5dc78 1-74
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_f3f0ed9d896c0f 1-460
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/evals/evals.json
+  s_f7e30e6e5246fc::t_97579f084713b9 1-249
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/evals/validate_references.py
+  s_f7e30e6e5246fc::t_e1a874ede55c3d 1-488
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/ActionBar.md
+  s_f7e30e6e5246fc::t_b34f813f7a88d0 1-206
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/AlphabetIndexer.md
+  s_f7e30e6e5246fc::t_23c3e6c69d4977 1-240
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Badge.md
+  s_f7e30e6e5246fc::t_5d702dfe1d4f11 1-233
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/BottomTab.md
+  s_f7e30e6e5246fc::t_691bce6432bcd0 1-188
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Button.md
+  s_f7e30e6e5246fc::t_0211d74b16d387 1-264
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Checkbox.md
+  s_f7e30e6e5246fc::t_19ec2503109ff5 1-262
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/CheckboxGroup.md
+  s_f7e30e6e5246fc::t_bfa167c629b068 1-176
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Chips.md
+  s_f7e30e6e5246fc::t_f7673213a3ad6a 1-211
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Counter.md
+  s_f7e30e6e5246fc::t_0318d90a3a768c 1-229
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Dialog.md
+  s_f7e30e6e5246fc::t_34f32361989311 1-326
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsActionBar.md
+  s_f7e30e6e5246fc::t_e0ebaeeeef3e8e 1-271
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsListItem.md
+  s_f7e30e6e5246fc::t_2291c795694bd3 1-329
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsListItemCard.md
+  s_f7e30e6e5246fc::t_3097cb4c95d120 1-372
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsNavDestination.md
+  s_f7e30e6e5246fc::t_8c1cee98cb5f34 1-268
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsNavigation.md
+  s_f7e30e6e5246fc::t_5e68f84c949dd2 1-424
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsSideBar.md
+  s_f7e30e6e5246fc::t_116b2c44164ff9 1-275
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsSideMenu.md
+  s_f7e30e6e5246fc::t_3f4de0c66e52df 1-276
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsSnackBar.md
+  s_f7e30e6e5246fc::t_f0ea6f642fafdc 1-311
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsTabs.md
+  s_f7e30e6e5246fc::t_03d8ffd7a3c26b 1-367
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/HdsVisualComponent.md
+  s_f7e30e6e5246fc::t_5a6df490911253 1-295
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/List.md
+  s_f7e30e6e5246fc::t_75406d3061ae26 1-300
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Menu.md
+  s_f7e30e6e5246fc::t_0c69b7ac7c1000 1-290
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/ModelSheet.md
+  s_f7e30e6e5246fc::t_fee5dc8c44d332 1-252
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/MultiWindowEntryInAPP.md
+  s_f7e30e6e5246fc::t_eddb898373d870 1-257
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/NavDestination.md
+  s_f7e30e6e5246fc::t_47f910498fb806 1-546
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Navigation.md
+  s_f7e30e6e5246fc::t_7ccdf4b0e50f08 1-581
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/PatternLock.md
+  s_f7e30e6e5246fc::t_9dbf937ad2ffc6 1-242
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Picker.md
+  s_f7e30e6e5246fc::t_ac2c456845bbb2 1-293
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/PopupTip.md
+  s_f7e30e6e5246fc::t_8c7c43c734fec9 1-406
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Progress.md
+  s_f7e30e6e5246fc::t_c9e2785ce3c896 1-228
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/QRCode.md
+  s_f7e30e6e5246fc::t_0fdbe868362a2c 1-147
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Radio.md
+  s_f7e30e6e5246fc::t_e3851ef02ef4e4 1-168
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Rating.md
+  s_f7e30e6e5246fc::t_57f8275dafe81a 1-194
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Refresh.md
+  s_f7e30e6e5246fc::t_db1f139fead6ec 1-515
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/ScrollBar.md
+  s_f7e30e6e5246fc::t_b83c4719ad542c 1-189
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Search.md
+  s_f7e30e6e5246fc::t_3a02f76b68435a 1-312
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/SegmentedButton.md
+  s_f7e30e6e5246fc::t_2d21511bbfd27e 1-282
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Select.md
+  s_f7e30e6e5246fc::t_6ef2110633b4a1 1-327
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Slider.md
+  s_f7e30e6e5246fc::t_14dbc1ad4fad63 1-305
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/SnackBar.md
+  s_f7e30e6e5246fc::t_4861adcb68f5d4 1-216
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/SubHeader.md
+  s_f7e30e6e5246fc::t_dd65b2f6622a6d 1-266
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/SubTab.md
+  s_f7e30e6e5246fc::t_c0929b8112e11b 1-213
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Swiper.md
+  s_f7e30e6e5246fc::t_7f156d3ab0f946 1-340
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Switch.md
+  s_f7e30e6e5246fc::t_1ac4b2f4415584 1-208
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Tabs.md
+  s_f7e30e6e5246fc::t_9f9333884f97f1 1-432
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Text.md
+  s_f7e30e6e5246fc::t_5480fd53309542 1-313
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/TextClock.md
+  s_f7e30e6e5246fc::t_0dc51569363ae3 1-189
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/TextInput.md
+  s_f7e30e6e5246fc::t_b0659b81d5163e 1-251
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/TextSelection.md
+  s_f7e30e6e5246fc::t_bd3737f42321db 1-203
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/TitleBar.md
+  s_f7e30e6e5246fc::t_a132872371b173 1-404
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Toast.md
+  s_f7e30e6e5246fc::t_9b7590a4e5d13b 1-285
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Toggle.md
+  s_f7e30e6e5246fc::t_7859fb338bfba4 1-198
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/Toolbar.md
+  s_f7e30e6e5246fc::t_4664d87309dfd6 1-311
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/patterns/data-fetching.md
+  s_f7e30e6e5246fc::t_fdad72fb7467c8 1-661
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/patterns/form-validation.md
+  s_f7e30e6e5246fc::t_e4b46eb2c78fd1 1-557
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/patterns/hds-migration.md
+  s_f7e30e6e5246fc::t_c8313da1423c5b 1-454
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkts-logic-completer/references/patterns/state-management.md
+  s_f7e30e6e5246fc::t_535acb00e25a4d 1-1139
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/FILES.md
+  s_f7e30e6e5246fc::t_710f14d95feea0 1-39
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_9d34477029f666 1-108
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/article-coverage-map.md
+  s_f7e30e6e5246fc::t_42aa679133c993 1-575
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/component-practice-index.json
+  s_f7e30e6e5246fc::t_e07c917df4bc0d 1-14873
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/component-practice-index.md
+  s_f7e30e6e5246fc::t_265db5e1fd2f39 1-179
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/drawing-shape-patterns.md
+  s_f7e30e6e5246fc::t_3aa65d41048a31 1-67
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/grid-drag-layout-patterns.md
+  s_f7e30e6e5246fc::t_565558be1c4644 1-78
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/hds-immersive-material-patterns.md
+  s_f7e30e6e5246fc::t_28098dab365d34 1-187
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/image-resource-fit-patterns.md
+  s_f7e30e6e5246fc::t_c70a465e75791b 1-72
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/input-focus-keyboard-patterns.md
+  s_f7e30e6e5246fc::t_d76f57d4df9f69 1-120
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/layout-containers-patterns.md
+  s_f7e30e6e5246fc::t_7a3f9f4b4c4838 1-89
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/list-grid-scroll-patterns.md
+  s_f7e30e6e5246fc::t_988427e552800b 1-141
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/list-lazy-refresh-patterns.md
+  s_f7e30e6e5246fc::t_b74ee7e12780f4 1-85
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/misc-components-patterns.md
+  s_f7e30e6e5246fc::t_19e9ee94e4eb54 1-33
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/navigation-routing-patterns.md
+  s_f7e30e6e5246fc::t_9c4314fa49e14a 1-73
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/picker-select-menu-patterns.md
+  s_f7e30e6e5246fc::t_932f742fc0093e 1-94
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/scroll-nested-gesture-patterns.md
+  s_f7e30e6e5246fc::t_099581669ea4d6 1-62
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/selection-controls-patterns.md
+  s_f7e30e6e5246fc::t_784480bc7ea989 1-84
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/slider-progress-feedback-patterns.md
+  s_f7e30e6e5246fc::t_0952a81eb02bde 1-86
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/stack-patterns.md
+  s_f7e30e6e5246fc::t_82de392fd15ff1 1-169
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/swiper-carousel-patterns.md
+  s_f7e30e6e5246fc::t_da70ccc1706ae9 1-91
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/tabs-navigation-patterns.md
+  s_f7e30e6e5246fc::t_69863f5ab64715 1-121
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/tabs-patterns.md
+  s_f7e30e6e5246fc::t_38c82b256ec18a 1-71
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/text-image-video-patterns.md
+  s_f7e30e6e5246fc::t_b24483df899139 1-150
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/text-rich-display-patterns.md
+  s_f7e30e6e5246fc::t_7fd380911a1007 1-74
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/video-playback-fullscreen-patterns.md
+  s_f7e30e6e5246fc::t_053ff51ec37fce 1-73
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/references/xcomponent-native-patterns.md
+  s_f7e30e6e5246fc::t_0f797360d4f776 1-75
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-component-best-practices/scripts/search-practices.mjs
+  s_f7e30e6e5246fc::t_af78525a352c2f 1-333
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-scoring-workflow/FILES.md
+  s_f7e30e6e5246fc::t_e00d7e5980b4a6 1-6
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui-scoring-workflow/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_41949b04f23707 1-170
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/FILES.md
+  s_f7e30e6e5246fc::t_e0c9fbfaf5d2e4 1-19
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_8a40bcbfdd9828 1-104
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/assets/cases/case1-direct-replacement/HdsTabsPage.ets
+  s_f7e30e6e5246fc::t_a336805344e500 1-107
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/assets/cases/case1-direct-replacement/OriginalTabsPage.ets
+  s_f7e30e6e5246fc::t_05eadd02e4b692 1-84
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/assets/cases/case1-direct-replacement/README.md
+  s_f7e30e6e5246fc::t_06287723ce8b49 1-258
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/references/components.md
+  s_f7e30e6e5246fc::t_20f90ad331df02 1-870
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/references/config-examples.md
+  s_f7e30e6e5246fc::t_9556875d1a459e 1-197
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/references/do-not-invent-attributes.md
+  s_f7e30e6e5246fc::t_5655dae61984c6 1-74
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-arkui2hds/references/migration-patterns.md
+  s_f7e30e6e5246fc::t_0c8e8297fe769e 1-189
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-html-to-arkui/FILES.md
+  s_f7e30e6e5246fc::t_326c359f45bfc6 1-24
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-html-to-arkui/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_2929bd9111fbe5 1-172
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-html-to-arkui/scripts/html-assets-materialize.mjs
+  s_f7e30e6e5246fc::t_787c0e9ad30629 1-634
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-html-to-arkui/scripts/html-frame-regions.mjs
+  s_f7e30e6e5246fc::t_9b8b227cc69449 1-1005
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-html-to-arkui/scripts/html-image-sample.mjs
+  s_f7e30e6e5246fc::t_bf6011f1250c39 1-333
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-html-to-arkui/scripts/html-source-capture.mjs
+  s_f7e30e6e5246fc::t_a3a59c6d33f826 1-699
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-html-to-arkui/scripts/html-source-freeze.mjs
+  s_f7e30e6e5246fc::t_7d94a874cdb457 1-318
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-html-to-arkui/scripts/local-resources.mjs
+  s_f7e30e6e5246fc::t_e0040776b1f056 1-210
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-lanhu-to-arkui/FILES.md
+  s_f7e30e6e5246fc::t_67be610d97d9a0 1
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-lanhu-to-arkui/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_b4eb7fd7ac3fc7 1-26
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-mastergo-to-arkui/FILES.md
+  s_f7e30e6e5246fc::t_b19194cc47d702 1
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-mastergo-to-arkui/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_9250e1759b5536 1-18
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-multidevice-adaptation/FILES.md
+  s_f7e30e6e5246fc::t_a76648750d9fc9 1-4
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-multidevice-adaptation/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_a47c40b0f95206 1-86
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/FILES.md
+  s_f7e30e6e5246fc::t_4ee79fdf44045f 1-31
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_00628a1b1c5bd2 1-327
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-basic-mapping.md
+  s_f7e30e6e5246fc::t_51809c80e41f5a 1-457
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-common-issues.md
+  s_f7e30e6e5246fc::t_d30a3fe631c3fc 1-516
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/button.md
+  s_f7e30e6e5246fc::t_1b41fb1a937d33 1-104
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/flex.md
+  s_f7e30e6e5246fc::t_1eb54a9c9c7b76 1-115
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/grid.md
+  s_f7e30e6e5246fc::t_4e82d484e58c10 1-121
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/image.md
+  s_f7e30e6e5246fc::t_d51a826b7c7839 1-118
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/list.md
+  s_f7e30e6e5246fc::t_752d909638f5b9 1-152
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/location.md
+  s_f7e30e6e5246fc::t_68311de25d8473 1-160
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/richeditor.md
+  s_f7e30e6e5246fc::t_f697607e87947f 1-132
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/row-column.md
+  s_f7e30e6e5246fc::t_c197b76fdee568 1-118
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/stack.md
+  s_f7e30e6e5246fc::t_505ce2249df269 1-106
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/swiper.md
+  s_f7e30e6e5246fc::t_f70958cfccad23 1-117
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/tabs.md
+  s_f7e30e6e5246fc::t_83662c56debf33 1-163
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/text-input.md
+  s_f7e30e6e5246fc::t_c1f78f19dc62db 1-147
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/text.md
+  s_f7e30e6e5246fc::t_48345c77fe4ef3 1-145
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/api-cards/waterflow.md
+  s_f7e30e6e5246fc::t_4ec0b73d8b2473 1-116
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/index.md
+  s_f7e30e6e5246fc::t_e2fbb178dc175a 1-23
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/arkui-knowledge-base/matching.md
+  s_f7e30e6e5246fc::t_78a928197b6037 1-127
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-react-to-arkui/references/clarification-template.md
+  s_f7e30e6e5246fc::t_6adf4ec38847a9 1-53
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/FILES.md
+  s_f7e30e6e5246fc::t_e2b2a9eb73ba38 1-33
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_0f6d0550519a0a 1-171
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/architecture-patterns/api-architecture.md
+  s_f7e30e6e5246fc::t_862d521decec8a 1-270
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/architecture-patterns/data-architecture.md
+  s_f7e30e6e5246fc::t_e75b2d3b91e744 1-335
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/architecture-patterns/logic-architecture.md
+  s_f7e30e6e5246fc::t_52c5b8d42a2c22 1-251
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/architecture-patterns/ui-architecture.md
+  s_f7e30e6e5246fc::t_ae1ecfe92322b0 1-385
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/best-practices/chip-recommendation.md
+  s_f7e30e6e5246fc::t_194cbf295bcc4f 1-184
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/best-practices/new-style-patterns.md
+  s_f7e30e6e5246fc::t_65bafa157a60b2 1-312
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/best-practices/title-mask.md
+  s_f7e30e6e5246fc::t_b1c39a7be6f43f 1-191
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/engineering/code-audit.md
+  s_f7e30e6e5246fc::t_2de8dd9989c821 1-459
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/engineering/coding-standards.md
+  s_f7e30e6e5246fc::t_c153a0742de79a 1-451
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/engineering/dependency-management.md
+  s_f7e30e6e5246fc::t_1c55321ba1eb21 1-211
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/methodology/behavior-audit.md
+  s_f7e30e6e5246fc::t_d896cca9f8d574 1-143
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/methodology/diff-analysis.md
+  s_f7e30e6e5246fc::t_e1dfd1084fff91 1-115
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/methodology/dimension-identification.md
+  s_f7e30e6e5246fc::t_8bcfd4e4a42624 1-161
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/methodology/output-format.md
+  s_f7e30e6e5246fc::t_2719c2e747ea71 1-347
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-repo-understand/references/methodology/understanding-modes.md
+  s_f7e30e6e5246fc::t_06d17ade477fb1 1-212
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/FILES.md
+  s_f7e30e6e5246fc::t_1f948256538962 1-20
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_414e29c4c87c6c 1-357
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/assets/example-dsl.json
+  s_f7e30e6e5246fc::t_7ac0a8e7e1273a 1-107
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/assets/template-config.json
+  s_f7e30e6e5246fc::t_2e9e428c891eac 1-168
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/references/breakpoints.md
+  s_f7e30e6e5246fc::t_926cb5f4ab6e08 1-273
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/references/chunks.md
+  s_f7e30e6e5246fc::t_c1739131c67a76 1-107
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/references/dsl-schema.md
+  s_f7e30e6e5246fc::t_da00279415fa6f 1-133
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/references/multi-device-responsive-layout.md
+  s_f7e30e6e5246fc::t_24fe97d6d75fd1 1-176
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/references/patterns.md
+  s_f7e30e6e5246fc::t_57bb4f9ccd3c19 1-299
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-responsive-layout-generator/references/rules.md
+  s_f7e30e6e5246fc::t_c30c663c1c8e9e 1-158
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/FILES.md
+  s_f7e30e6e5246fc::t_3907cfad51799e 1-23
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_b3a3684f5da414 1-663
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/assets/design-template.md
+  s_f7e30e6e5246fc::t_e7908715b1f9b9 1-473
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/assets/template-data-storage.md
+  s_f7e30e6e5246fc::t_ede24634216361 1-258
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/assets/template-device-capability.md
+  s_f7e30e6e5246fc::t_a68d286698e062 1-348
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/assets/template-multimedia.md
+  s_f7e30e6e5246fc::t_fb58dba7133741 1-283
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/assets/template-network.md
+  s_f7e30e6e5246fc::t_6c6a64bc7f9060 1-224
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/assets/template-ui-page.md
+  s_f7e30e6e5246fc::t_3e84a16c4939ed 1-315
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/references/animation-design.md
+  s_f7e30e6e5246fc::t_7fc1e7629c066d 1-84
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/references/arkts-standards.md
+  s_f7e30e6e5246fc::t_12fb975a13af62 1-245
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/references/design-spec.md
+  s_f7e30e6e5246fc::t_4a6882c9147cfb 1-407
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/references/increment-design.md
+  s_f7e30e6e5246fc::t_36c5dbaf64a5ad 1-507
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-solution-design/references/module-design-mode.md
+  s_f7e30e6e5246fc::t_dc4440971f7b89 1-77
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-ui-reconstruction-score/FILES.md
+  s_f7e30e6e5246fc::t_0a75626b2e61be 1-14
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-ui-reconstruction-score/INSTRUCTIONS.md
+  s_f7e30e6e5246fc::t_f93a52dd0ba25e 1-184
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-ui-reconstruction-score/references/analysis_workflow.md
+  s_f7e30e6e5246fc::t_94c38987fd230d 1-120
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-ui-reconstruction-score/references/scoring_schema.md
+  s_f7e30e6e5246fc::t_5380c5d5689e8e 1-83
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-ui-reconstruction-score/references/vlm_prompt.md
+  s_f7e30e6e5246fc::t_9efdf3b8189ea9 1-61
+packages/server/resources/skills/hmos-design-to-arkts/references/capabilities/hmos-d2a-ui-reconstruction-score/scripts/ui_score.py
+  s_f7e30e6e5246fc::t_2f781aca435876 1-651
+packages/server/resources/skills/hmos-design-to-arkts/references/design-doc-auto-recovery.md
+  s_f7e30e6e5246fc::t_0dd8ebf0fe01f7 1-100
+packages/server/resources/skills/hmos-design-to-arkts/references/device-screenshot.md
+  s_f7e30e6e5246fc::t_df1e96aeaaf8c4 1-82
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/fast/stages/01-acquire-figma-react-source.md
+  s_f7e30e6e5246fc::t_91344d380d4dd1 1-105
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/fast/stages/02-convert-react-to-arkui.md
+  s_f7e30e6e5246fc::t_58a1d18852942c 1-107
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/fast/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_c5577edb3203f0 1-36
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/fast/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_e4f75fa2abfb23 1-69
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/fast/stages/05-summary.md
+  s_f7e30e6e5246fc::t_8293a3774e46ce 1-40
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/full/stages/01-acquire-figma-react-source.md
+  s_f7e30e6e5246fc::t_ec30735b9b5b35 1-170
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/full/stages/02-convert-react-to-arkui.md
+  s_f7e30e6e5246fc::t_ed2452f7974015 1-234
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/full/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_207e10fcda7f92 1-42
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/full/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_8980338b3c9a0a 1-68
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/full/stages/05-visual-calibration.md
+  s_f7e30e6e5246fc::t_acefd772b38382 1-210
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/full/stages/06-summary.md
+  s_f7e30e6e5246fc::t_d16818f482dd2f 1-38
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/stage-catalog-fast.json
+  s_f7e30e6e5246fc::t_e76085fe4aad88 1-44
+packages/server/resources/skills/hmos-design-to-arkts/references/figma/stage-catalog-full.json
+  s_f7e30e6e5246fc::t_34b9e77fed9dbe 1-54
+packages/server/resources/skills/hmos-design-to-arkts/references/html-facts.md
+  s_f7e30e6e5246fc::t_8e8cf44f41e11f 1-298
+packages/server/resources/skills/hmos-design-to-arkts/references/input-avoidance.md
+  s_f7e30e6e5246fc::t_9d4e57d6d60c52 1-66
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/fast/stages/01-acquire-lanhu-context.md
+  s_f7e30e6e5246fc::t_d7fd79bbc38eba 1-32
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/fast/stages/02-convert-lanhu-to-arkui.md
+  s_f7e30e6e5246fc::t_302c66b64615d5 1-13
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/fast/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_4c5eca79fe61e3 1-11
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/fast/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_7aff74a64bfcf2 1-23
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/fast/stages/05-summary.md
+  s_f7e30e6e5246fc::t_8339e18a426568 1-13
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/full/stages/01-acquire-lanhu-context.md
+  s_f7e30e6e5246fc::t_b99a4014d81860 1-26
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/full/stages/02-convert-lanhu-to-arkui.md
+  s_f7e30e6e5246fc::t_377de2fbadb59c 1-29
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/full/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_73ee8c65419c2c 1-7
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/full/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_fe0a5616ba37ab 1-9
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/full/stages/05-visual-calibration.md
+  s_f7e30e6e5246fc::t_028e728dd80217 1-11
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/full/stages/06-summary.md
+  s_f7e30e6e5246fc::t_6a225e5fd1b07d 1-15
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/input-contract.md
+  s_f7e30e6e5246fc::t_af36ed58a1673d 1-108
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/mcp-setup.md
+  s_f7e30e6e5246fc::t_237e10c9915566 1-75
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/runtime-contract.md
+  s_f7e30e6e5246fc::t_fb5a1a732b9ff5 1-15
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/stage-catalog-fast.json
+  s_f7e30e6e5246fc::t_ffa33dff146713 1-40
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/stage-catalog-full.json
+  s_f7e30e6e5246fc::t_d58efd3b2eadfd 1-47
+packages/server/resources/skills/hmos-design-to-arkts/references/lanhu/upstream-LICENSE
+  s_f7e30e6e5246fc::t_6a86dc2470e2da 1-21
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/acquire.md
+  s_f7e30e6e5246fc::t_a09ca960926b24 1-14
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/community/LICENSE
+  s_f7e30e6e5246fc::t_da6aa6285cd09d 1-21
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/community/README.md
+  s_f7e30e6e5246fc::t_d1a413281df349 1-78
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/community/deveco-community.patch
+  s_f7e30e6e5246fc::t_9bad131d4d0da1 1-1754
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/community/manifest.json
+  s_f7e30e6e5246fc::t_0e0ae5673b428b 1-26
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/convert.md
+  s_f7e30e6e5246fc::t_0596744ccb0225 1-9
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/fast/stages/01-acquire-mastergo-context.md
+  s_f7e30e6e5246fc::t_e1983145bce06d 1-27
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/fast/stages/02-convert-mastergo-to-arkui.md
+  s_f7e30e6e5246fc::t_f5a4131693c876 1-9
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/fast/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_3d01619f2ee37e 1-13
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/fast/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_0132c53815d4a7 1-13
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/fast/stages/05-summary.md
+  s_f7e30e6e5246fc::t_96daf6d6849330 1-13
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/full/stages/01-acquire-mastergo-context.md
+  s_f7e30e6e5246fc::t_c82b532fcedd73 1-27
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/full/stages/02-convert-mastergo-to-arkui.md
+  s_f7e30e6e5246fc::t_827f0a91add8a5 1-9
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/full/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_7ef6a8ca4dcf82 1-13
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/full/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_a3944a36e56579 1-13
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/full/stages/05-visual-calibration.md
+  s_f7e30e6e5246fc::t_d5d8b24690c34d 1-11
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/full/stages/06-summary.md
+  s_f7e30e6e5246fc::t_6befe1e3857028 1-13
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/input-contract.md
+  s_f7e30e6e5246fc::t_602c683788ae08 1-49
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/mcp-setup.md
+  s_f7e30e6e5246fc::t_aa5be52fe5ae81 1-192
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/runtime-contract.md
+  s_f7e30e6e5246fc::t_61e903592b5b69 1-25
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/stage-catalog-fast.json
+  s_f7e30e6e5246fc::t_bd3ca5de3f13c1 1-58
+packages/server/resources/skills/hmos-design-to-arkts/references/mastergo/stage-catalog-full.json
+  s_f7e30e6e5246fc::t_7e232e6059bb63 1-69
+packages/server/resources/skills/hmos-design-to-arkts/references/mcp-dependency.md
+  s_f7e30e6e5246fc::t_2521fa22427614 1-172
+packages/server/resources/skills/hmos-design-to-arkts/references/multidevice-adaptation.md
+  s_f7e30e6e5246fc::t_8d61e679575e8a 1-185
+packages/server/resources/skills/hmos-design-to-arkts/references/multidevice-mandatory.md
+  s_f7e30e6e5246fc::t_7177356fa61b06 1-85
+packages/server/resources/skills/hmos-design-to-arkts/references/multidevice-prompts.json
+  s_f7e30e6e5246fc::t_4e25178564041d 1-17
+packages/server/resources/skills/hmos-design-to-arkts/references/multidevice-setup.md
+  s_f7e30e6e5246fc::t_8cf81ce1fad25c 1-205
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/fast/stages/01-acquire-html-source.md
+  s_f7e30e6e5246fc::t_da4e7db04538bb 1-109
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/fast/stages/02-convert-html-to-arkui.md
+  s_f7e30e6e5246fc::t_beaa56db9eb4f3 1-111
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/fast/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_7c088547bca143 1-70
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/fast/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_593c2cea4709e4 1-108
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/fast/stages/05-summary.md
+  s_f7e30e6e5246fc::t_db5a8a52cde763 1-54
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/full/stages/01-acquire-html-source.md
+  s_f7e30e6e5246fc::t_76af83fe5b040c 1-214
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/full/stages/02-convert-html-to-arkui.md
+  s_f7e30e6e5246fc::t_0ec8c8aa73d479 1-173
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/full/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_a9fa1a97c0dffa 1-70
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/full/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_a5c9cfb1e1e21e 1-108
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/full/stages/05-visual-calibration.md
+  s_f7e30e6e5246fc::t_46e83e9fb10a5d 1-54
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/full/stages/06-summary.md
+  s_f7e30e6e5246fc::t_e03ce7183ee5c4 1-78
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/stage-catalog-fast.json
+  s_f7e30e6e5246fc::t_0627b1235239d7 1-40
+packages/server/resources/skills/hmos-design-to-arkts/references/others-html/stage-catalog-full.json
+  s_f7e30e6e5246fc::t_e366d96931219f 1-47
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/fast/stages/01-acquire-screenshot-input.md
+  s_f7e30e6e5246fc::t_703c0cf3f6df8f 1-125
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/fast/stages/02-convert-screenshot-to-arkui.md
+  s_f7e30e6e5246fc::t_f890fa52feb174 1-119
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/fast/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_f9c981c2e0837d 1-62
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/fast/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_b67d9928ce6fcf 1-85
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/fast/stages/05-summary.md
+  s_f7e30e6e5246fc::t_bb3bea0f269cb9 1-53
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/full/stages/01-acquire-screenshot-input.md
+  s_f7e30e6e5246fc::t_3ca564df7c1f51 1-125
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/full/stages/02-convert-screenshot-to-arkui.md
+  s_f7e30e6e5246fc::t_30b8b37ad089d0 1-188
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/full/stages/03-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_05ac808ed91428 1-62
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/full/stages/04-quality-and-build.md
+  s_f7e30e6e5246fc::t_044638b9cc7eec 1-76
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/full/stages/05-visual-calibration.md
+  s_f7e30e6e5246fc::t_a8e202ebf0c2d6 1-55
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/full/stages/06-summary.md
+  s_f7e30e6e5246fc::t_959860ca9c3e6a 1-69
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/stage-catalog-fast.json
+  s_f7e30e6e5246fc::t_37b0518138a5e2 1-40
+packages/server/resources/skills/hmos-design-to-arkts/references/others-visual/stage-catalog-full.json
+  s_f7e30e6e5246fc::t_fbdf5ed75996cf 1-47
+packages/server/resources/skills/hmos-design-to-arkts/references/page-structure-types.md
+  s_f7e30e6e5246fc::t_510c0081c4f92c 1-81
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/01-acquire-pixso-dsl.md
+  s_f7e30e6e5246fc::t_ef4f267b59d338 1-298
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/02-generate-skeleton-and-assets.md
+  s_f7e30e6e5246fc::t_fbad2bfd54dd33 1-245
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/03-understand-repository.md
+  s_f7e30e6e5246fc::t_7ad258b6b3a2bc 1-134
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/04-select-component-practices.md
+  s_f7e30e6e5246fc::t_d784513b5430d3 1-120
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/05-design-component-tree.md
+  s_f7e30e6e5246fc::t_4b484e893eeb25 1-240
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/06-implement-static-layout.md
+  s_f7e30e6e5246fc::t_3245845a5fd4b2 1-145
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/07-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_5b6466c9f387c9 1-141
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/08-quality-build-and-audits.md
+  s_f7e30e6e5246fc::t_21a69ab024fd93 1-401
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/fast/stages/09-summary.md
+  s_f7e30e6e5246fc::t_4a52c9da108266 1-110
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/01-acquire-pixso-dsl.md
+  s_f7e30e6e5246fc::t_7ee5dae9a09795 1-298
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/02-generate-skeleton-and-assets.md
+  s_f7e30e6e5246fc::t_9f8b332bce2e26 1-245
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/03-understand-repository.md
+  s_f7e30e6e5246fc::t_5e17744e069082 1-134
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/04-select-component-practices.md
+  s_f7e30e6e5246fc::t_06811c49c02de1 1-120
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/05-design-and-confirm-component-tree.md
+  s_f7e30e6e5246fc::t_7c1047e906042e 1-300
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/06-implement-static-layout.md
+  s_f7e30e6e5246fc::t_028cff68ddf1d1 1-145
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/07-complete-interaction-logic.md
+  s_f7e30e6e5246fc::t_7c0721fd9b428b 1-141
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/08-quality-build-and-audits.md
+  s_f7e30e6e5246fc::t_55d4758c4f793f 1-401
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/09-visual-calibration.md
+  s_f7e30e6e5246fc::t_3329a82982436d 1-204
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/full/stages/10-summary.md
+  s_f7e30e6e5246fc::t_86847f6a2e6e2a 1-124
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/stage-catalog-fast.json
+  s_f7e30e6e5246fc::t_28662c5148a7de 1-64
+packages/server/resources/skills/hmos-design-to-arkts/references/pixso/stage-catalog-full.json
+  s_f7e30e6e5246fc::t_f6bec0fb6fade0 1-70
+packages/server/resources/skills/hmos-design-to-arkts/references/repo-context.md
+  s_f7e30e6e5246fc::t_d28a6b9740e725 1-80
+packages/server/resources/skills/hmos-design-to-arkts/references/requirement-clarification.md
+  s_f7e30e6e5246fc::t_abc573bf680a42 1-184
+packages/server/resources/skills/hmos-design-to-arkts/references/responsive-baseline.md
+  s_f7e30e6e5246fc::t_4180147ff7d7cf 1-60
+packages/server/resources/skills/hmos-design-to-arkts/references/runtime-contract.md
+  s_f7e30e6e5246fc::t_1adde747c215b8 1-482
+packages/server/resources/skills/hmos-design-to-arkts/references/system-ui-decision.md
+  s_f7e30e6e5246fc::t_66217f148f6b3f 1-169
+packages/server/resources/skills/hmos-design-to-arkts/references/visual-spec.md
+  s_f7e30e6e5246fc::t_7144303d51edab 1-153
+packages/server/resources/skills/hmos-design-to-arkts/scripts/adaptation-contract.mjs
+  s_f7e30e6e5246fc::t_f3b3d988634252 1-985
+packages/server/resources/skills/hmos-design-to-arkts/scripts/adaptation-matrix-audit.mjs
+  s_f7e30e6e5246fc::t_2c9e72ad956743 1-711
+packages/server/resources/skills/hmos-design-to-arkts/scripts/device-scope.mjs
+  s_f7e30e6e5246fc::t_14b9b0a020b363 1-194
+packages/server/resources/skills/hmos-design-to-arkts/scripts/figma-asset-check.mjs
+  s_f7e30e6e5246fc::t_a6f1a1b0313cb1 1-1961
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-capture.mjs
+  s_f7e30e6e5246fc::t_2e7faed01098db 1-235
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-connection.mjs
+  s_f7e30e6e5246fc::t_a6e7ae1c2e081d 1-130
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-import-assets.mjs
+  s_f7e30e6e5246fc::t_31f2f7628d079b 1-59
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-mastergo.patch.json
+  s_f7e30e6e5246fc::t_d6eeef1cfbee3d 1-44
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-private.mjs
+  s_f7e30e6e5246fc::t_9152c53690903a 1-65
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-runtime-lock.json
+  s_f7e30e6e5246fc::t_01a85eaa707b2b 1-35
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-runtime.mjs
+  s_f7e30e6e5246fc::t_f05801c5e3452a 1-22
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-setup.mjs
+  s_f7e30e6e5246fc::t_d65bd242139313 1-391
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-source.mjs
+  s_f7e30e6e5246fc::t_45749fcb9a4370 1-575
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu-workflow.mjs
+  s_f7e30e6e5246fc::t_6284e9ec73889b 1-489
+packages/server/resources/skills/hmos-design-to-arkts/scripts/lanhu_login.py
+  s_f7e30e6e5246fc::t_65aced695d15a2 1-250
+packages/server/resources/skills/hmos-design-to-arkts/scripts/layout-audit.mjs
+  s_f7e30e6e5246fc::t_4445e209e70df0 1-1065
+packages/server/resources/skills/hmos-design-to-arkts/scripts/mandatory-audit.mjs
+  s_f7e30e6e5246fc::t_2361ddffb68ba7 1-1049
+packages/server/resources/skills/hmos-design-to-arkts/scripts/mastergo-capture.mjs
+  s_f7e30e6e5246fc::t_07e0085e68a9fe 1-248
+packages/server/resources/skills/hmos-design-to-arkts/scripts/mastergo-community-start.mjs
+  s_f7e30e6e5246fc::t_bbb634577dc9f7 1-79
+packages/server/resources/skills/hmos-design-to-arkts/scripts/mastergo-community-verify.mjs
+  s_f7e30e6e5246fc::t_3c31ad3291dd59 1-43
+packages/server/resources/skills/hmos-design-to-arkts/scripts/mastergo-connection.mjs
+  s_f7e30e6e5246fc::t_a0b0659aba0117 1-116
+packages/server/resources/skills/hmos-design-to-arkts/scripts/mastergo-evidence.mjs
+  s_f7e30e6e5246fc::t_4d43d6e1816f73 1-122
+packages/server/resources/skills/hmos-design-to-arkts/scripts/mastergo-preflight.mjs
+  s_f7e30e6e5246fc::t_e713d2165f1a60 1-88
+packages/server/resources/skills/hmos-design-to-arkts/scripts/mastergo-source.mjs
+  s_f7e30e6e5246fc::t_652a530afc38a9 1-306
+packages/server/resources/skills/hmos-design-to-arkts/scripts/pixso-arkts/call-pixso-arkts.mjs
+  s_f7e30e6e5246fc::t_38097c0fb6cb0e 1-226
+packages/server/resources/skills/hmos-design-to-arkts/scripts/pixso-arkts/pixso-arkts.js
+  s_f7e30e6e5246fc::t_e315a47da54636 1-10243
+packages/server/resources/skills/hmos-design-to-arkts/scripts/visual_probe.mjs
+  s_f7e30e6e5246fc::t_e1a92397e18249 1-1297
+packages/server/resources/skills/hmos-design-to-arkts/scripts/visual_region_diff.mjs
+  s_f7e30e6e5246fc::t_1340ecd3b4bbaa 1-528
+packages/server/resources/skills/hmos-design-to-arkts/scripts/workflow.mjs
+  s_f7e30e6e5246fc::t_248f6da1168efc 1-8142
+packages/server/resources/skills/hmos-dfx-analyzer/FILES.md
+  s_f7e30e6e5246fc::t_685ff427a9baf7 1-14
+packages/server/resources/skills/hmos-dfx-analyzer/SKILL.md
+  s_f7e30e6e5246fc::t_de3b0dd32013eb 1-717
+packages/server/resources/skills/hmos-dfx-analyzer/changelog/CHANGELOG.md
+  s_f7e30e6e5246fc::t_f1c2c3880ba3ae 1-17
+packages/server/resources/skills/hmos-dfx-analyzer/evals/evals.json
+  s_f7e30e6e5246fc::t_995ed927047cca 1-119
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/analyzer.md
+  s_f7e30e6e5246fc::t_3a15419e9649d7 1-471
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/references/fault-mode-library.md
+  s_f7e30e6e5246fc::t_db60fc19eb8649 1-94
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/references/ffrt-freeze-analysis.md
+  s_f7e30e6e5246fc::t_ce54c57dd1b9a7 1-132
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/references/libuv-freeze-analysis.md
+  s_f7e30e6e5246fc::t_97d180f9ad1912 1-116
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/__init__.py
+  s_f7e30e6e5246fc::t_ab11ce845f1c51 1-40
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/binder.py
+  s_f7e30e6e5246fc::t_c726a2a9a8d698 1-343
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/collector.py
+  s_f7e30e6e5246fc::t_0f659050b93df6 1-84
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/common.py
+  s_f7e30e6e5246fc::t_efe46e9c77a5c6 1-132
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/faultlog.py
+  s_f7e30e6e5246fc::t_5a75e1448e8487 1-212
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/main.py
+  s_f7e30e6e5246fc::t_1167b41c24fff8 1-81
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/report.py
+  s_f7e30e6e5246fc::t_e6bb8180005a4a 1-675
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/sections.py
+  s_f7e30e6e5246fc::t_59b4c6f4d1f9df 1-377
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/freeze/stack.py
+  s_f7e30e6e5246fc::t_9877bc51d12044 1-165
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/llvm_addr2line.py
+  s_f7e30e6e5246fc::t_49b14dbab8742d 1-123
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/match_so.py
+  s_f7e30e6e5246fc::t_9e9047be1a7e98 1-120
+packages/server/resources/skills/hmos-dfx-analyzer/references/appfreeze/scripts/sample_stack_analyzer.py
+  s_f7e30e6e5246fc::t_357ca263325a19 1-209
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/analyzer.md
+  s_f7e30e6e5246fc::t_8630cbf569f5cf 1-470
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/arkdata.md
+  s_f7e30e6e5246fc::t_dfd8c6383f383f 1-325
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/arkui.md
+  s_f7e30e6e5246fc::t_0249291d73262a 1-266
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/arkweb.md
+  s_f7e30e6e5246fc::t_b0515c72730028 1-144
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/fault_mode.md
+  s_f7e30e6e5246fc::t_996232eb1a0dab 1-178
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/gwp_asan.md
+  s_f7e30e6e5246fc::t_d4c7f9104bfd5b 1-300
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/jsruntime.md
+  s_f7e30e6e5246fc::t_08380b26e9f671 1-339
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/jsvm.md
+  s_f7e30e6e5246fc::t_45ba90d48b6589 1-203
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/libuv.md
+  s_f7e30e6e5246fc::t_a29ba4919d1828 1-166
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/memory_corruption.md
+  s_f7e30e6e5246fc::t_03c79f2727874c 1-348
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/memory_corruption_second_scene.md
+  s_f7e30e6e5246fc::t_bb13513bd98aa7 1-74
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/multithreading.md
+  s_f7e30e6e5246fc::t_408d0fc4d8981e 1-284
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/render_service.md
+  s_f7e30e6e5246fc::t_0b9b158ce57e39 1-300
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/references/rosen_text.md
+  s_f7e30e6e5246fc::t_85df1244b740ce 1-41
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/__init__.py
+  s_f7e30e6e5246fc::t_40b4f88fad85e7 1-36
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/collector.py
+  s_f7e30e6e5246fc::t_be2d29a5180a2a 1-93
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/common.py
+  s_f7e30e6e5246fc::t_0d3a31d18b392c 1-68
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/crash_log.py
+  s_f7e30e6e5246fc::t_35e0e34d23ee0a 1-275
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/extract_hilog.py
+  s_f7e30e6e5246fc::t_1c14339c92228a 1-69
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/hints.py
+  s_f7e30e6e5246fc::t_e55872efb5e216 1-251
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/main.py
+  s_f7e30e6e5246fc::t_f540558cc3eda5 1-82
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/match_so.py
+  s_f7e30e6e5246fc::t_0d559b3726fc06 1-120
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/ohos_llvm_tools.py
+  s_f7e30e6e5246fc::t_15aef36298e34d 1-279
+packages/server/resources/skills/hmos-dfx-analyzer/references/cppcrash/scripts/report.py
+  s_f7e30e6e5246fc::t_0fe5e646fdbe96 1-226
+packages/server/resources/skills/hmos-dfx-analyzer/references/jscrash/analyzer.md
+  s_f7e30e6e5246fc::t_9faa462cd4c388 1-174
+packages/server/resources/skills/hmos-dfx-analyzer/references/jscrash/references/fault-mode-library.md
+  s_f7e30e6e5246fc::t_07da702d622f7b 1-107
+packages/server/resources/skills/hmos-dfx-analyzer/references/jscrash/references/jscrash-patterns.md
+  s_f7e30e6e5246fc::t_e0e7ffad07bf86 1-92
+packages/server/resources/skills/hmos-dfx-analyzer/references/jscrash/references/sourcemap-symbolication.md
+  s_f7e30e6e5246fc::t_6978edb58c26ed 1-67
+packages/server/resources/skills/hmos-dfx-analyzer/references/jscrash/scripts/hstack/bin/hstack
+  s_f7e30e6e5246fc::t_82e48b33c8607f 1-25
+packages/server/resources/skills/hmos-dfx-analyzer/references/jscrash/scripts/hstack/bin/hstack.bat
+  s_f7e30e6e5246fc::t_977a16131b18b3 1-26
+packages/server/resources/skills/hmos-dfx-analyzer/references/jscrash/scripts/hstack/lib/index.js
+  s_f7e30e6e5246fc::t_bceee05532277d 1-2
+packages/server/resources/skills/hmos-dfx-analyzer/references/jscrash/scripts/hstack/lib/index.js.LICENSE.txt
+  s_f7e30e6e5246fc::t_716143dab89b73 1
+packages/server/resources/skills/hmos-dfx-analyzer/references/report-encoding-pitfalls.md
+  s_f7e30e6e5246fc::t_b5a601ec89ae7e 1-41
+packages/server/resources/skills/hmos-dfx-analyzer/references/white-screen/analyzer.md
+  s_f7e30e6e5246fc::t_e5543e7c044bd3 1-129
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/collect/collect-hilog.mjs
+  s_f7e30e6e5246fc::t_d8e9a78569ac0f 1-120
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/collect/jscrash-report.mjs
+  s_f7e30e6e5246fc::t_ba18393035f5e2 1-138
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/collect/parse-jscrash-log.mjs
+  s_f7e30e6e5246fc::t_85c942b651ba0e 1-126
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/collect/shared/deveco-cli.mjs
+  s_f7e30e6e5246fc::t_2f19896bdc09fc 1-79
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/collect/shared/jscrash-parse.mjs
+  s_f7e30e6e5246fc::t_1d7a97ac71d808 1-389
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/collect/shared/utils.mjs
+  s_f7e30e6e5246fc::t_cb5c2b49b8f83b 1-27
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/export_report.py
+  s_f7e30e6e5246fc::t_ca4d335354814b 1-379
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/identify_fault_log.py
+  s_f7e30e6e5246fc::t_d0fb8b1be071e4 1-500
+packages/server/resources/skills/hmos-dfx-analyzer/scripts/report_template.html
+  s_f7e30e6e5246fc::t_4de44918e9d156 1-103
+packages/server/resources/skills/hmos-dfx-analyzer/test-cases/functional.md
+  s_f7e30e6e5246fc::t_af4008a76eb0a4 1-160
+packages/server/resources/skills/hmos-dfx-analyzer/test-cases/smoke.md
+  s_f7e30e6e5246fc::t_72807400ef7d2d 1-123
+packages/server/resources/skills/hmos-dfx-analyzer/test-cases/test-prompts.md
+  s_f7e30e6e5246fc::t_52e519bac2d414 1-35
+packages/server/resources/skills/hmos-dfx-analyzer/test-cases/trigger.md
+  s_f7e30e6e5246fc::t_0f8c7d6b00c79d 1-140
+packages/server/resources/skills/ui-verification-with-deeplink/SKILL.md
+  s_f7e30e6e5246fc::t_280a15099c9365 1-304
+packages/server/resources/ui-verification/package.json
+  s_f7e30e6e5246fc::t_d45f75c109f3f4 1-59
+packages/server/resources/ui-verification/uiVerification.mjs
+  s_f7e30e6e5246fc::t_3853cc3de46c5e 1-10393
+packages/server/src/agent.rs
+  s_f7e30e6e5246fc::t_87de645f5d1a80 1-3107
+packages/server/src/auth.rs
+  s_f7e30e6e5246fc::t_4b24e913e12489 1-109
+packages/server/src/config.rs
+  s_f7e30e6e5246fc::t_4536dbf8788389 1-176
+packages/server/src/dev_env.rs
+  s_f7e30e6e5246fc::t_7ed8ed423ba409 1-241
+packages/server/src/deveco.rs
+  s_f7e30e6e5246fc::t_719b334bcae67a 1-1058
+packages/server/src/events.rs
+  s_f7e30e6e5246fc::t_e7c2cdfb6e00aa 1-36
+packages/server/src/ids.rs
+  s_f7e30e6e5246fc::t_8b17fdaec66fa9 1-35
+packages/server/src/lib.rs
+  s_f7e30e6e5246fc::t_2c2dfe76366c36 1-19
+packages/server/src/llm.rs
+  s_f7e30e6e5246fc::t_d7c59498008b44 1-705
+packages/server/src/main.rs
+  s_f7e30e6e5246fc::t_937fb733a34594 1-146
+packages/server/src/mcp.rs
+  s_f7e30e6e5246fc::t_dc7ec8fa512ec2 1-1293
+packages/server/src/prompts.rs
+  s_f7e30e6e5246fc::t_fc3e3d2ced7453 1-318
+packages/server/src/protocol.rs
+  s_f7e30e6e5246fc::t_d86ee95c847e2f 1-265
+packages/server/src/providers.rs
+  s_f7e30e6e5246fc::t_45d5c273a97152 1-1226
+packages/server/src/server.rs
+  s_f7e30e6e5246fc::t_0d03cc0c6a8774 1-1772
+packages/server/src/skills.rs
+  s_f7e30e6e5246fc::t_a665715a83a815 1-308
+packages/server/src/state.rs
+  s_f7e30e6e5246fc::t_47369c3356a296 1-587
+packages/server/src/store.rs
+  s_f7e30e6e5246fc::t_3437e6eb834c74 1-293
+packages/server/src/tools/arkts.rs
+  s_f7e30e6e5246fc::t_1773d74ea8346e 1-424
+packages/server/src/tools/design.rs
+  s_f7e30e6e5246fc::t_6794d2b0ca0856 1-1562
+packages/server/src/tools/mod.rs
+  s_f7e30e6e5246fc::t_b6c3d3254a1bdf 1-1869
+packages/server/src/tools/ui_verification.rs
+  s_f7e30e6e5246fc::t_03c489e1dd32a5 1-319
+packages/server/src/tools/websearch.rs
+  s_f7e30e6e5246fc::t_6826e3a572f636 1-237
+packaging/AGENTS.md
+  s_f7e30e6e5246fc::t_3b3be75e7171b2 1-22
+packaging/first-run.txt
+  s_f7e30e6e5246fc::t_1ba58c9688260a 1-15
+packaging/voice-helper.swift
+  s_f7e30e6e5246fc::t_a1a714b1850eed 1-212
+scripts/AGENTS.md
+  s_f7e30e6e5246fc::t_76f912696d9478 1-26
+scripts/build-deveco-code.sh
+  s_f7e30e6e5246fc::t_173a4c660ba82d 1-137
+scripts/package-linux.sh
+  s_f7e30e6e5246fc::t_0b51c118a6d7d9 1-152
+scripts/package-macos.sh
+  s_f7e30e6e5246fc::t_427127188b862f 1-537
+scripts/package-windows.ps1
+  s_f7e30e6e5246fc::t_cd4996e18b2673 1-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "f069fcb9b4d11f7b74001b203450968836d597f8",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "ANIEOOO <83930305+ANIEOOO@users.noreply.github.com>"
+    }
+  }
+}
