@@ -1,0 +1,67 @@
+ARCHITECTURE.md
+  s_f7e30e6e5246fc::t_560e983754b44d 8,88-93,101-108,111,1728,1924
+Cargo.lock
+  s_f7e30e6e5246fc::t_8180aa842b1ccc 338-387,479-484,667-680,890-898,1076-1155,1512-1517,1542-1547,1568-1578,2972-2977,3039-3049,3061-3072,3190-3199,3275-3280,3408-3410,3412-3426,3459-3485
+Cargo.toml
+  s_f7e30e6e5246fc::t_87a851dfcd2480 6
+README.md
+  s_f7e30e6e5246fc::t_ff2863633c8373 264-279,900-906
+integrations/deveco-code/README.md
+  s_f7e30e6e5246fc::t_abd95f5cd5c7f2 3-7,13,15-16,18-21,49
+packages/app/src/app/permission_policy.rs
+  s_f7e30e6e5246fc::t_c20822df24e215 115
+packages/server/Cargo.toml
+  s_f7e30e6e5246fc::t_c7d551b61ba242 1-25
+packages/server/resources/models.dev.json
+  s_f7e30e6e5246fc::t_ed00786fba1fa5 1
+packages/server/src/agent.rs
+  s_f7e30e6e5246fc::t_ee23d8971ae136 1-1556
+packages/server/src/auth.rs
+  s_f7e30e6e5246fc::t_7d5ef553b0d349 1-109
+packages/server/src/config.rs
+  s_f7e30e6e5246fc::t_d219a0bfe9d924 1-152
+packages/server/src/deveco.rs
+  s_f7e30e6e5246fc::t_661ca96adcb102 1-985
+packages/server/src/events.rs
+  s_f7e30e6e5246fc::t_d916a8ea7b4b7c 1-36
+packages/server/src/ids.rs
+  s_f7e30e6e5246fc::t_138f19c7e2021b 1-35
+packages/server/src/lib.rs
+  s_f7e30e6e5246fc::t_8b3866f2a7eafa 1-16
+packages/server/src/llm.rs
+  s_f7e30e6e5246fc::t_599825713aadb9 1-627
+packages/server/src/main.rs
+  s_f7e30e6e5246fc::t_bed18dc0746777 1-146
+packages/server/src/mcp.rs
+  s_f7e30e6e5246fc::t_837fb689c11aff 1-1247
+packages/server/src/protocol.rs
+  s_f7e30e6e5246fc::t_8f1b4053ecdcc8 1-265
+packages/server/src/providers.rs
+  s_f7e30e6e5246fc::t_fa075099aba3a3 1-702
+packages/server/src/server.rs
+  s_f7e30e6e5246fc::t_7d5a2051ea19fc 1-1514
+packages/server/src/state.rs
+  s_f7e30e6e5246fc::t_0bf04fcd8352de 1-586
+packages/server/src/store.rs
+  s_f7e30e6e5246fc::t_ef759e80d50ffd 1-270
+packages/server/src/tools.rs
+  s_f7e30e6e5246fc::t_47dcf4ab37fbc0 1-1064
+scripts/build-deveco-code.sh
+  s_f7e30e6e5246fc::t_5a4e85af7ec71b 2,4-7,9-14,22-23,28-30,34,42-52,61-62,66-78,81-86,89-90,92-93,95-96,100-102,104,106-108,110,117-120,127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "677dd8770419bc6af3feadeafe4f02cdd96d2c10",
+  "prompts": {},
+  "sessions": {
+    "s_f7e30e6e5246fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2834e-499b-7822-9706-9ce755084c93",
+        "model": "qwen-cn/deepseek-v4.1-flash-1214"
+      },
+      "human_author": "zhangyuchen <zhangyuchen45@huawei.com>"
+    }
+  }
+}
