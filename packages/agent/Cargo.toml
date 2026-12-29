@@ -1,0 +1,15 @@
+[package]
+name = "deveco-agent"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "HTTP/SSE client and process supervisor for the embedded deveco-code AI service."
+
+[dependencies]
+getrandom = "0.4"
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

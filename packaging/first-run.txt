@@ -1,0 +1,15 @@
+DevEco Code Desktop 首次打开说明（macOS / Apple Silicon）
+
+本应用使用 ad-hoc 签名，尚未经过 Apple 公证。通过飞书、微信或浏览器下载后，
+macOS 会给应用写入隔离标记，双击可能提示“应用程序 DevEco Code Desktop 无法打开”。
+这不是安装包损坏，按下面步骤即可打开：
+
+1. 把 DevEco Code Desktop.app 拖到“应用程序”。
+2. 打开“终端”，执行：
+
+   xattr -dr com.apple.quarantine "/Applications/DevEco Code Desktop.app"
+   open "/Applications/DevEco Code Desktop.app"
+
+3. 仅从可信发送者安装，并可用同目录的 SHA256SUMS.txt 校验安装包。
+
+注意：当前版本仅支持 Apple Silicon（M 系列芯片）Mac。

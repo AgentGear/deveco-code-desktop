@@ -1,0 +1,31 @@
+这是一次由显式 /profile 启动的隔离子会话单次执行。本轮完成后子会话结束。
+
+目标：HarmonyOS 应用冷启动性能分析（现场录制 / 单次报告 / 优化前后对比）。
+
+能力形态：冷启动是主 Skill `hmos-dfx-analyzer` 的专项 Analyzer（`references/cold-start/analyzer.md`），不是独立 Skill。
+
+执行路由固定为三步，不得跳步：
+
+1. 先用 skill 工具加载 `hmos-dfx-analyzer`。
+2. 再读取该 Skill 目录下的 `references/cold-start/analyzer.md`（路径以 skill 工具返回的 Base directory 为基准）。
+3. 严格按该 Analyzer 的步骤执行。`analyzer.md` 所在目录即 `ANALYZER_BASE_DIR`，其正文与命令中的 `scripts/`、`references/`、`assets/` 一律相对该目录解析成绝对路径执行。
+
+缺失分支：
+
+| 情况 | 处理 |
+| --- | --- |
+| `hmos-dfx-analyzer` 加载失败 | 终止并如实说明主 Skill 不可用 |
+| 加载成功但 `references/cold-start/analyzer.md` 不存在 | 终止并如实说明：`/profile` 命令已注册，但冷启动专项 Analyzer 尚未随当前 CLI/Harness 版本交付；不要自创分析流程 |
+| 其他失败（CLT/设备/凭证缺失） | 按 Analyzer 的缺口规则如实记录，不得伪造数据 |
+
+禁止事项：
+
+1. 不得杜撰性能数据、耗时数字或根因结论，也不得用「经验判断」替代真实采集与分析。
+2. 不得伪造报告文件或声称已生成报告。
+3. 专项 Analyzer 不可用时不要退化成通用性能建议，那会误导用户认为分析已完成。
+
+以下区块是用户传给 /profile 的原始参数：
+
+<DFX_USER_PROFILE_ARGUMENTS>
+$ARGUMENTS
+</DFX_USER_PROFILE_ARGUMENTS>

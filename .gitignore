@@ -1,0 +1,6 @@
+/target/
+/dist/
+.homegraph/
+.DS_Store
+node_modules/
+/integrations/deveco-code/runtime/

@@ -1,0 +1,156 @@
+name: Multi-platform Build
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Artifact version label"
+        required: false
+        default: "0.0.1"
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: multi-platform-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build ${{ matrix.name }}
+    runs-on: ${{ matrix.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: macos-arm64
+            runner: macos-15
+            platform: macos
+            arch: arm64
+            runtime: darwin-arm64
+          - name: macos-x64
+            runner: macos-15-intel
+            platform: macos
+            arch: x64
+            runtime: darwin-x64
+          - name: windows-x64
+            runner: windows-latest
+            platform: windows
+            arch: x64
+            runtime: win32-x64
+          - name: linux-x64
+            runner: ubuntu-24.04
+            platform: linux
+            arch: x64
+            runtime: linux-x64
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Install Linux runtime libraries
+        if: matrix.platform == 'linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libxkbcommon0 libwayland-client0 libxkbcommon-x11-0
+
+      - name: Resolve artifact version
+        shell: bash
+        run: |
+          if [ "${GITHUB_REF_TYPE:-}" = "tag" ]; then
+            version="${GITHUB_REF_NAME#v}"
+          else
+            version="${{ inputs.version || '0.0.1' }}"
+          fi
+          echo "APP_VERSION=$version" >> "$GITHUB_ENV"
+          echo "Artifact version: $version"
+
+      - name: Fetch Rust dependencies
+        run: cargo fetch --locked
+
+      - name: Build embedded deveco-code runtime
+        shell: bash
+        run: bash scripts/build-deveco-code.sh
+
+      - name: Format, lint and test
+        shell: bash
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --workspace --all-targets --locked --offline -- -D warnings
+          cargo test --workspace --locked --offline --quiet --no-fail-fast
+
+      - name: Package macOS app
+        if: matrix.platform == 'macos'
+        shell: bash
+        env:
+          VERSION: ${{ env.APP_VERSION }}
+          ARCH: ${{ matrix.arch }}
+        run: bash scripts/package-macos.sh
+
+      - name: Package Linux bundle
+        if: matrix.platform == 'linux'
+        shell: bash
+        env:
+          VERSION: ${{ env.APP_VERSION }}
+          ARCH: ${{ matrix.arch }}
+        run: bash scripts/package-linux.sh
+
+      - name: Package Windows bundle
+        if: matrix.platform == 'windows'
+        shell: pwsh
+        run: ./scripts/package-windows.ps1 -Version "$env:APP_VERSION" -Arch "${{ matrix.arch }}"
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: deveco-code-desktop-${{ matrix.name }}
+          path: |
+            dist/*.dmg
+            dist/*.zip
+            dist/*.tar.gz
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+
+  release:
+    name: Publish GitHub Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Download build artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Assemble release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p release
+          find artifacts -type f \( -name '*.dmg' -o -name '*.zip' -o -name '*.tar.gz' \) \
+            -exec cp {} release/ \;
+          : > release/SHA256SUMS.txt
+          for sums in artifacts/*/SHA256SUMS.txt; do
+            if [ -f "$sums" ]; then
+              cat "$sums" >> release/SHA256SUMS.txt
+            fi
+          done
+          sort -o release/SHA256SUMS.txt release/SHA256SUMS.txt
+          cat release/SHA256SUMS.txt
+
+      - name: Upload to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="${GITHUB_REF_NAME}"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 \
+            || gh release create "$tag" --repo "$GITHUB_REPOSITORY" --generate-notes
+          gh release upload "$tag" release/* --clobber --repo "$GITHUB_REPOSITORY"

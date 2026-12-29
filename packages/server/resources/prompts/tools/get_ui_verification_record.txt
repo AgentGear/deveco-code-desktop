@@ -1,0 +1,1 @@
+根据校验 ID 将完整校验记录（含 history.md、设备日志、每步截图、layout 布局截图以及 report.html 校验报告）导出到指定目录，用户可在浏览器中打开导出的 report.html 查看完整校验过程

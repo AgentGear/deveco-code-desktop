@@ -1,0 +1,25 @@
+[package]
+name = "deveco-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Rust implementation of the deveco-code AI service (HTTP/SSE server)."
+
+[lib]
+name = "deveco_server"
+path = "src/lib.rs"
+
+[[bin]]
+name = "deveco-server"
+path = "src/main.rs"
+
+[dependencies]
+axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "tokio"] }
+base64 = "0.22"
+futures-util = { version = "0.3", default-features = false }
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync", "time", "signal", "io-util", "fs", "process"] }
+ureq = { version = "2.12", default-features = false, features = ["tls"] }

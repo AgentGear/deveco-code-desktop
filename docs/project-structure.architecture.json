@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "DevEco Code Desktop 项目结构",
+    "locale": "zh-CN",
+    "quality_profile": "showcase",
+    "output": "docs/project-structure.html",
+    "viewBox": [
+      1240,
+      660
+    ],
+    "views": [
+      {
+        "id": "crate-layers",
+        "label": "crate 分层",
+        "focus": [
+          "app",
+          "core",
+          "agent",
+          "lsp",
+          "debug"
+        ],
+        "note": "app 只做状态编排与视图，四个服务 crate 各管一类能力。"
+      },
+      {
+        "id": "toolchain",
+        "label": "AI 与工具链",
+        "focus": [
+          "agent",
+          "deveco_svc",
+          "lsp",
+          "lang_srv",
+          "debug",
+          "dap_adapters"
+        ],
+        "note": "AI、语言服务器与调试适配器都通过标准协议连接外部进程。"
+      },
+      {
+        "id": "local-system",
+        "label": "本地系统",
+        "focus": [
+          "core",
+          "git_cli",
+          "app",
+          "config"
+        ],
+        "note": "Git/PTY 交给本机进程，布局与会话原子写入用户配置目录。"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "rune",
+      "type": "external",
+      "label": "Rune 工具包",
+      "sublabel": "rune · rune-kit · 主题",
+      "pos": [
+        40,
+        44
+      ],
+      "size": [
+        230,
+        66
+      ],
+      "tag": "git 依赖"
+    },
+    {
+      "id": "app",
+      "type": "frontend",
+      "label": "deveco-rune",
+      "sublabel": "packages/app · 原生桌面工作台",
+      "pos": [
+        490,
+        34
+      ],
+      "size": [
+        280,
+        80
+      ],
+      "tag": "状态编排 + 视图"
+    },
+    {
+      "id": "config",
+      "type": "external",
+      "label": "用户配置目录",
+      "sublabel": "layout / sessions / settings",
+      "pos": [
+        1000,
+        44
+      ],
+      "size": [
+        200,
+        66
+      ],
+      "tag": "原子持久化"
+    },
+    {
+      "id": "core",
+      "type": "backend",
+      "label": "deveco-core",
+      "sublabel": "packages/core · 工作区/分析/Git/终端",
+      "pos": [
+        60,
+        312
+      ],
+      "size": [
+        240,
+        78
+      ],
+      "tag": "无 UI"
+    },
+    {
+      "id": "agent",
+      "type": "backend",
+      "label": "deveco-agent",
+      "sublabel": "packages/agent · HTTP/SSE 客户端",
+      "pos": [
+        340,
+        312
+      ],
+      "size": [
+        240,
+        78
+      ],
+      "tag": "无 Agent 循环"
+    },
+    {
+      "id": "lsp",
+      "type": "backend",
+      "label": "deveco-lsp",
+      "sublabel": "packages/lsp · LSP 客户端",
+      "pos": [
+        620,
+        312
+      ],
+      "size": [
+        240,
+        78
+      ],
+      "tag": "stdio 会话"
+    },
+    {
+      "id": "debug",
+      "type": "backend",
+      "label": "deveco-debug",
+      "sublabel": "packages/debug · DAP 客户端",
+      "pos": [
+        900,
+        312
+      ],
+      "size": [
+        240,
+        78
+      ],
+      "tag": "子进程适配器"
+    },
+    {
+      "id": "git_cli",
+      "type": "external",
+      "label": "Git CLI + PTY Shell",
+      "sublabel": "本机进程",
+      "pos": [
+        60,
+        512
+      ],
+      "size": [
+        240,
+        62
+      ]
+    },
+    {
+      "id": "deveco_svc",
+      "type": "external",
+      "label": "deveco-code 服务",
+      "sublabel": "外部 AI · HTTP/SSE",
+      "pos": [
+        340,
+        512
+      ],
+      "size": [
+        240,
+        62
+      ],
+      "tag": "OAuth / API Key"
+    },
+    {
+      "id": "lang_srv",
+      "type": "external",
+      "label": "语言服务器",
+      "sublabel": "rust-analyzer / tsserver / clangd",
+      "pos": [
+        620,
+        512
+      ],
+      "size": [
+        240,
+        62
+      ]
+    },
+    {
+      "id": "dap_adapters",
+      "type": "external",
+      "label": "DAP 适配器",
+      "sublabel": "debugpy / lldb-dap / dlv",
+      "pos": [
+        900,
+        512
+      ],
+      "size": [
+        240,
+        62
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Rust workspace · 单仓库 5 个 crate",
+      "wraps": [
+        "app",
+        "core",
+        "agent",
+        "lsp",
+        "debug"
+      ],
+      "pad": 22
+    }
+  ],
+  "connections": [
+    {
+      "id": "rune-app",
+      "from": "rune",
+      "to": "app",
+      "label": "提供 UI 组件",
+      "fromSide": "right",
+      "toSide": "left",
+      "labelAt": [
+        380,
+        72
+      ]
+    },
+    {
+      "id": "app-config",
+      "from": "app",
+      "to": "config",
+      "label": "layout / sessions",
+      "fromSide": "right",
+      "toSide": "left",
+      "labelAt": [
+        885,
+        72
+      ]
+    },
+    {
+      "id": "app-core",
+      "from": "app",
+      "to": "core",
+      "label": "Workspace·Git·Terminal",
+      "variant": "emphasis",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelAt": [
+        180,
+        245
+      ]
+    },
+    {
+      "id": "app-agent",
+      "from": "app",
+      "to": "agent",
+      "label": "AI 会话 / SSE 投影",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelAt": [
+        460,
+        245
+      ]
+    },
+    {
+      "id": "app-lsp",
+      "from": "app",
+      "to": "lsp",
+      "label": "补全 · 诊断",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelAt": [
+        740,
+        245
+      ]
+    },
+    {
+      "id": "app-debug",
+      "from": "app",
+      "to": "debug",
+      "label": "调试会话",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelAt": [
+        1020,
+        245
+      ]
+    },
+    {
+      "id": "core-git",
+      "from": "core",
+      "to": "git_cli",
+      "label": "git / PTY",
+      "variant": "emphasis",
+      "labelAt": [
+        180,
+        451
+      ]
+    },
+    {
+      "id": "agent-svc",
+      "from": "agent",
+      "to": "deveco_svc",
+      "label": "HTTP + SSE",
+      "labelAt": [
+        460,
+        451
+      ]
+    },
+    {
+      "id": "lsp-lang",
+      "from": "lsp",
+      "to": "lang_srv",
+      "label": "stdio JSON-RPC",
+      "labelAt": [
+        740,
+        451
+      ]
+    },
+    {
+      "id": "debug-dap",
+      "from": "debug",
+      "to": "dap_adapters",
+      "label": "DAP stdio",
+      "labelAt": [
+        1020,
+        451
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "分层边界",
+      "items": [
+        "除 app 外，各 crate 不依赖 UI",
+        "app 只负责状态编排、交互与视图绘制",
+        "core 暴露通用 Workspace 接口，无平台 SDK 绑定"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "外部依赖",
+      "items": [
+        "deveco-code、语言服务器、DAP 适配器均为外部进程",
+        "仓库不捆绑 Node / Rust / Python 运行时",
+        "未配置时优雅降级到内置分析"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "共享基础",
+      "items": [
+        "Rune 工具包提供编辑器、分栏与 Markdown",
+        "deveco-core 提供工作区、分析、格式化与终端",
+        "布局、会话与设置写入用户配置目录"
+      ]
+    }
+  ]
+}

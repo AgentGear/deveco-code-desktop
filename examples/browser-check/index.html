@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Rune 浏览器检查</title>
+    <style>body { display: none; }</style>
+  </head>
+  <body>
+    <h1>浏览器阅读视图</h1>
+    <p>这是一张本地 <strong>HTML</strong> 测试页面，用于验证右侧浏览器页签。</p>
+    <ul>
+      <li>异步加载</li>
+      <li>Markdown 渲染</li>
+      <li>链接导航</li>
+    </ul>
+    <pre><code>fn main() {
+    println!("browser ready");
+}</code></pre>
+    <p><a href="second.html">打开第二页</a></p>
+    <script>document.body.innerHTML = "must not execute";</script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members = [
+    "packages/core",
+    "packages/agent",
+    "packages/server",
+    "packages/debug",
+    "packages/lsp",
+    "packages/app",
+]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+license = "MIT"
+rust-version = "1.88"
+
+[workspace.dependencies]
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rune = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487", default-features = true, features = ["native-file-dialog"] }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487", default-features = false, features = ["syntax", "code-editor", "markdown", "mermaid"] }
+rune-notify = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487" }
+rune-theme-opencode = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487" }
+
+[patch.crates-io]
+winit = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487" }
+wgpu = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487" }
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "b5cc08260c42ebbeaa7fb371f311ae4822055487" }
+
